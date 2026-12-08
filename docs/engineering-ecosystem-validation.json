@@ -1,0 +1,178 @@
+{
+  "scope": "Engineering Ecosystem only; pre-existing worktree changes preserved",
+  "modifiedOrAddedFiles": [
+    "src/components/estate/ecosystem/ecosystem-renderer.ts",
+    "src/components/estate/ecosystem/energy-propagation-controller.ts",
+    "src/components/estate/ecosystem/engineering-ecosystem.tsx",
+    "src/components/estate/ecosystem/core-formation-generator.ts",
+    "src/components/estate/ecosystem/radial-layout-engine.ts",
+    "src/components/estate/ecosystem/ecosystem-data.ts",
+    "src/components/estate/laboratory.tsx",
+    "src/app/page.tsx",
+    "src/app/globals.css",
+    "src/data/technology-stack.ts",
+    "src/data/technology-stack.json",
+    "docs/ecosystem-assets.json",
+    "public/logos/eco-c.svg",
+    "public/logos/eco-tailscale.svg",
+    "public/logos/eco-cplusplus.svg",
+    "public/logos/eco-hashcat.svg",
+    "public/logos/eco-fedora.svg",
+    "public/logos/eco-parrotsecurity.svg",
+    "public/logos/eco-csharp.svg"
+  ],
+  "validationFiles": [
+    "scripts/validate-ecosystem-geometry.cjs",
+    "scripts/profile-ecosystem.cjs",
+    "scripts/validate-ecosystem-typography.cjs",
+    "scripts/inspect-ecosystem-media.cjs",
+    "scripts/validate-ecosystem-console.cjs",
+    "scripts/validate-ecosystem-mobile-transitions.cjs",
+    "scripts/validate-ecosystem-animation.cjs",
+    "scripts/capture-ecosystem.cjs",
+    "scripts/validate-laboratory.cjs",
+    "scripts/validate-portfolio.cjs"
+  ],
+  "removedObsoleteFiles": [
+    "src/components/estate/orbital/orbit-layout-engine.ts",
+    "src/components/estate/orbital/orbital-technology-explorer.tsx",
+    "scripts/validate-orbit-geometry.cjs"
+  ],
+  "implementation": {
+    "domains": 10,
+    "technologies": 69,
+    "newDependencies": 0,
+    "rendering": "Canvas 2D energy field and fluid conduits; semantic SVG annular sectors and measured textPath labels; passive local brand assets",
+    "geometry": "Deterministic collision-aware independent radial depths; complete ecosystem at container width >=720px; focused radial fan exclusively below720px",
+    "motion": "One frame-rate-independent animation loop; bounded procedural formations with continuous morphing; staged absorption, energy arrival, activation and reverse retraction; interruptible switching",
+    "accessibility": "Keyboard selection, arrow navigation, Escape/core reset, pause, reduced motion, accessible technology list; animation suspended outside viewport and inactive tabs",
+    "content": "All 29 previously verified surviving records retained; requested unverified additions explicitly marked exploration; Robotics and Development removed from component"
+  },
+  "executedValidation": {
+    "productionBuild": "passed",
+    "typescript": "passed: npx tsc --noEmit",
+    "lint": "0 errors; one pre-existing generated allPosts.js anonymous-default-export warning",
+    "browserSuite": "Chromium, Firefox, WebKit; 12 viewport widths from320 to2560; every domain; keyboard/touch; reduced motion; pause; rapid switching; suspension; zero reported accessibility violations",
+    "geometry": "72 layouts; no segment/technology collisions or clipping",
+    "typography": "Actual rendered SVG character extents in all three engines at320,390,768,1440",
+    "animation": "10 repeated engagement/retraction cycles;53 unique procedural reaction signatures;512 core-source attachment checks; activation synchronized to energy arrival",
+    "console": "No runtime, console or HTTP errors in three engines; local logo loading verified",
+    "portfolioRegression": "passed across existing routes and responsive layouts",
+    "visualReview": "Desktop/mobile states, intermediate absorption/retraction frames,20-image repeated-formation study and both playable WebM recordings inspected",
+    "mobileTransitions": "Chromium, Firefox, WebKit: focused canvas retained during retraction, outgoing fan fades before incoming fan, active domain preserved across portrait/landscape changes, Escape and overview restoration; zero runtime errors"
+  },
+  "performance": {
+    "environment": {
+      "browser": "Headless Google Chrome",
+      "desktopViewport": "1440\u00d71000",
+      "mobileViewport": "390\u00d7844",
+      "physicalDevices": false,
+      "notes": "The host also caps a blank-page requestAnimationFrame loop at approximately 30Hz."
+    },
+    "baseline": {
+      "fps": 30.001653634452303,
+      "meanFrameMs": 33.331496062992116,
+      "p95FrameMs": 33.40000000000009,
+      "frames": 127
+    },
+    "profiles": [
+      {
+        "mobile": false,
+        "state": "idle",
+        "fps": 30.001653634452296,
+        "meanFrameMs": 33.33149606299212,
+        "p95FrameMs": 33.400000000000546,
+        "frames": 127,
+        "rendererSamples": [
+          {
+            "workMs": 0.8008333331594865,
+            "p95Ms": 0.9000000059604645,
+            "frameMs": 32.72166666676601,
+            "fps": 30.5607905056883,
+            "filaments": 56,
+            "dpr": 1,
+            "mobile": false
+          }
+        ]
+      },
+      {
+        "mobile": false,
+        "state": "selected",
+        "fps": 30.002362390739425,
+        "meanFrameMs": 33.330708661417326,
+        "p95FrameMs": 33.400000000001455,
+        "frames": 127,
+        "rendererSamples": [
+          {
+            "workMs": 1.3299999998261531,
+            "p95Ms": 1.7000000029802322,
+            "frameMs": 33.332499999999996,
+            "fps": 30.000750018750473,
+            "filaments": 56,
+            "dpr": 1,
+            "mobile": false
+          }
+        ]
+      },
+      {
+        "mobile": true,
+        "state": "idle",
+        "fps": 30.000944911650762,
+        "meanFrameMs": 33.33228346456693,
+        "p95FrameMs": 33.400000000000546,
+        "frames": 127,
+        "rendererSamples": [
+          {
+            "workMs": 0.5033333340038856,
+            "p95Ms": 0.6000000089406967,
+            "frameMs": 32.670833333407835,
+            "fps": 30.608340772790807,
+            "filaments": 28,
+            "dpr": 1.5,
+            "mobile": true
+          }
+        ]
+      },
+      {
+        "mobile": true,
+        "state": "selected",
+        "fps": 30.00165363445229,
+        "meanFrameMs": 33.33149606299213,
+        "p95FrameMs": 33.400000000001455,
+        "frames": 127,
+        "rendererSamples": [
+          {
+            "workMs": 0.9316666663934787,
+            "p95Ms": 1.4000000059604645,
+            "frameMs": 33.332499999999996,
+            "fps": 30.000750018750473,
+            "filaments": 28,
+            "dpr": 1.5,
+            "mobile": true
+          }
+        ]
+      }
+    ]
+  },
+  "scopeVerification": {
+    "globalTokensAndUnrelatedCSS": "unchanged",
+    "unrelatedHomepageSections": "unchanged",
+    "verifiedRecordsRetained": 29,
+    "heroVideoSha256": "8f6d07772b07a759d3f047404e6eb1b8706cf3000e31e89e3e4c666419e19d0d",
+    "newDependencies": 0
+  },
+  "artifacts": {
+    "screenshots": "artifacts/ecosystem/",
+    "desktopRecording": "artifacts/ecosystem/recordings/desktop-energy-cycle.webm",
+    "mobileRecording": "artifacts/ecosystem/recordings/mobile-energy-cycle.webm",
+    "formationStudy": "artifacts/ecosystem/formation-study.png"
+  },
+  "limitations": [
+    "No physical iOS or Android device was available; mobile coverage uses browser emulation.",
+    "Headless host caps blank-page and ecosystem animation at approximately30Hz;60fps could not be verified here.",
+    "System headless Chrome also terminates prolonged blank-page sessions; long repeated-interaction recording uses Firefox.",
+    "Hydra and The Harvester retain readable names because a suitable official local logo was unavailable.",
+    "GitNexus reports low tracked-diff risk but does not include untracked files; manual source references and saved baseline comparisons supplement it."
+  ],
+  "deployment": "No deployment, commit or push performed"
+}

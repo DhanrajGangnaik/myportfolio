@@ -1,0 +1,48 @@
+{
+  "assets": [
+    {
+      "id": "c",
+      "logo": "/logos/eco-c.svg",
+      "source": "https://github.com/devicons/devicon/blob/master/icons/c/c-original.svg"
+    },
+    {
+      "id": "cplusplus",
+      "logo": "/logos/eco-cplusplus.svg",
+      "source": "https://github.com/devicons/devicon/blob/master/icons/cplusplus/cplusplus-original.svg"
+    },
+    {
+      "id": "csharp",
+      "logo": "/logos/eco-csharp.svg",
+      "source": "https://github.com/devicons/devicon/blob/master/icons/csharp/csharp-original.svg"
+    },
+    {
+      "id": "tailscale",
+      "logo": "/logos/eco-tailscale.svg",
+      "source": "https://tailscale.com/press",
+      "treatment": "Official monochrome light variant"
+    },
+    {
+      "id": "hashcat",
+      "logo": "/logos/eco-hashcat.svg",
+      "source": "https://hashcat.net/s/i/hashcat-icon.png",
+      "treatment": "Brand-colour Simple Icons mark"
+    },
+    {
+      "id": "fedora",
+      "logo": "/logos/eco-fedora.svg",
+      "source": "https://github.com/devicons/devicon/blob/master/icons/fedora/fedora-original.svg"
+    },
+    {
+      "id": "parrotsecurity",
+      "logo": "/logos/eco-parrotsecurity.svg",
+      "source": "https://gitlab.com/parrotsec/project/documentation/-/blob/d1d426b9cb3ea0efd16a2b34056c1ebb21bb9af9/static/img/parrot-logo.svg",
+      "treatment": "Brand-colour Simple Icons mark"
+    }
+  ],
+  "notes": [
+    "Existing marks retain the provenance in technology-stack-logo-sources.json.",
+    "Newly requested tools carry exploration status.",
+    "Hydra and The Harvester use readable names because no suitable local official mark is supplied.",
+    "Development and robotics entries have been removed from this component registry as requested."
+  ]
+}

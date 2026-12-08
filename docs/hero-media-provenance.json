@@ -1,0 +1,11 @@
+{
+  "reference": "https://pin.it/19HqpekL4",
+  "permission": "User confirmed rights-holder permission in this conversation.",
+  "media": "Original cached 9.4-second animation, 720x720, 30 fps, 282 frames.",
+  "desktop": "public/artwork/hero-original.mp4: byte-for-byte original source.",
+  "mobile": "public/artwork/hero-original-mobile.mp4: video stream copied without reencoding; unused audio removed and faststart enabled.",
+  "poster": "public/artwork/hero-original-poster.jpg: extracted original first frame, for loading/unsupported/reduced-motion display only.",
+  "visual_validation": "All 282 decoded frame hashes match between original and mobile files. BT.709 retained. No filters, recoloring, masking, background removal or custom shaders.",
+  "webm_evaluation": "High-quality VP9 encodes were larger than the original MP4. They were discarded in favor of the smaller original with exact video preservation.",
+  "original_sha256": "8f6d07772b07a759d3f047404e6eb1b8706cf3000e31e89e3e4c666419e19d0d"
+}

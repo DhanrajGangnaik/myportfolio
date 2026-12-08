@@ -1,0 +1,578 @@
+[
+  {
+    "width": 318,
+    "active": null,
+    "mode": "mobile",
+    "height": 342,
+    "iconSize": 34,
+    "technologyCount": 69
+  },
+  {
+    "width": 318,
+    "active": "languages",
+    "mode": "mobile",
+    "height": 786.8316474393771,
+    "iconSize": 34,
+    "technologyCount": 69
+  },
+  {
+    "width": 318,
+    "active": "ai",
+    "mode": "mobile",
+    "height": 582.8316474393771,
+    "iconSize": 34,
+    "technologyCount": 69
+  },
+  {
+    "width": 318,
+    "active": "compute",
+    "mode": "mobile",
+    "height": 662.8316474393771,
+    "iconSize": 34,
+    "technologyCount": 69
+  },
+  {
+    "width": 318,
+    "active": "observability",
+    "mode": "mobile",
+    "height": 582.8316474393771,
+    "iconSize": 34,
+    "technologyCount": 69
+  },
+  {
+    "width": 318,
+    "active": "devops",
+    "mode": "mobile",
+    "height": 582.8316474393771,
+    "iconSize": 34,
+    "technologyCount": 69
+  },
+  {
+    "width": 318,
+    "active": "networking",
+    "mode": "mobile",
+    "height": 582.8316474393771,
+    "iconSize": 34,
+    "technologyCount": 69
+  },
+  {
+    "width": 318,
+    "active": "storage",
+    "mode": "mobile",
+    "height": 582.8316474393771,
+    "iconSize": 34,
+    "technologyCount": 69
+  },
+  {
+    "width": 318,
+    "active": "web3",
+    "mode": "mobile",
+    "height": 582.8316474393771,
+    "iconSize": 34,
+    "technologyCount": 69
+  },
+  {
+    "width": 318,
+    "active": "security",
+    "mode": "mobile",
+    "height": 662.8316474393771,
+    "iconSize": 34,
+    "technologyCount": 69
+  },
+  {
+    "width": 318,
+    "active": "systems",
+    "mode": "mobile",
+    "height": 666.8316474393771,
+    "iconSize": 34,
+    "technologyCount": 69
+  },
+  {
+    "width": 358,
+    "active": null,
+    "mode": "mobile",
+    "height": 382,
+    "iconSize": 34,
+    "technologyCount": 69
+  },
+  {
+    "width": 358,
+    "active": "languages",
+    "mode": "mobile",
+    "height": 822,
+    "iconSize": 34,
+    "technologyCount": 69
+  },
+  {
+    "width": 358,
+    "active": "ai",
+    "mode": "mobile",
+    "height": 618,
+    "iconSize": 34,
+    "technologyCount": 69
+  },
+  {
+    "width": 358,
+    "active": "compute",
+    "mode": "mobile",
+    "height": 698,
+    "iconSize": 34,
+    "technologyCount": 69
+  },
+  {
+    "width": 358,
+    "active": "observability",
+    "mode": "mobile",
+    "height": 618,
+    "iconSize": 34,
+    "technologyCount": 69
+  },
+  {
+    "width": 358,
+    "active": "devops",
+    "mode": "mobile",
+    "height": 618,
+    "iconSize": 34,
+    "technologyCount": 69
+  },
+  {
+    "width": 358,
+    "active": "networking",
+    "mode": "mobile",
+    "height": 618,
+    "iconSize": 34,
+    "technologyCount": 69
+  },
+  {
+    "width": 358,
+    "active": "storage",
+    "mode": "mobile",
+    "height": 618,
+    "iconSize": 34,
+    "technologyCount": 69
+  },
+  {
+    "width": 358,
+    "active": "web3",
+    "mode": "mobile",
+    "height": 618,
+    "iconSize": 34,
+    "technologyCount": 69
+  },
+  {
+    "width": 358,
+    "active": "security",
+    "mode": "mobile",
+    "height": 618,
+    "iconSize": 34,
+    "technologyCount": 69
+  },
+  {
+    "width": 358,
+    "active": "systems",
+    "mode": "mobile",
+    "height": 698,
+    "iconSize": 34,
+    "technologyCount": 69
+  },
+  {
+    "width": 373,
+    "active": null,
+    "mode": "mobile",
+    "height": 397,
+    "iconSize": 34,
+    "technologyCount": 69
+  },
+  {
+    "width": 373,
+    "active": "languages",
+    "mode": "mobile",
+    "height": 837,
+    "iconSize": 34,
+    "technologyCount": 69
+  },
+  {
+    "width": 373,
+    "active": "ai",
+    "mode": "mobile",
+    "height": 633,
+    "iconSize": 34,
+    "technologyCount": 69
+  },
+  {
+    "width": 373,
+    "active": "compute",
+    "mode": "mobile",
+    "height": 713,
+    "iconSize": 34,
+    "technologyCount": 69
+  },
+  {
+    "width": 373,
+    "active": "observability",
+    "mode": "mobile",
+    "height": 633,
+    "iconSize": 34,
+    "technologyCount": 69
+  },
+  {
+    "width": 373,
+    "active": "devops",
+    "mode": "mobile",
+    "height": 633,
+    "iconSize": 34,
+    "technologyCount": 69
+  },
+  {
+    "width": 373,
+    "active": "networking",
+    "mode": "mobile",
+    "height": 633,
+    "iconSize": 34,
+    "technologyCount": 69
+  },
+  {
+    "width": 373,
+    "active": "storage",
+    "mode": "mobile",
+    "height": 633,
+    "iconSize": 34,
+    "technologyCount": 69
+  },
+  {
+    "width": 373,
+    "active": "web3",
+    "mode": "mobile",
+    "height": 633,
+    "iconSize": 34,
+    "technologyCount": 69
+  },
+  {
+    "width": 373,
+    "active": "security",
+    "mode": "mobile",
+    "height": 633,
+    "iconSize": 34,
+    "technologyCount": 69
+  },
+  {
+    "width": 373,
+    "active": "systems",
+    "mode": "mobile",
+    "height": 633,
+    "iconSize": 34,
+    "technologyCount": 69
+  },
+  {
+    "width": 388,
+    "active": null,
+    "mode": "mobile",
+    "height": 412,
+    "iconSize": 34,
+    "technologyCount": 69
+  },
+  {
+    "width": 388,
+    "active": "languages",
+    "mode": "mobile",
+    "height": 812,
+    "iconSize": 34,
+    "technologyCount": 69
+  },
+  {
+    "width": 388,
+    "active": "ai",
+    "mode": "mobile",
+    "height": 648,
+    "iconSize": 34,
+    "technologyCount": 69
+  },
+  {
+    "width": 388,
+    "active": "compute",
+    "mode": "mobile",
+    "height": 648,
+    "iconSize": 34,
+    "technologyCount": 69
+  },
+  {
+    "width": 388,
+    "active": "observability",
+    "mode": "mobile",
+    "height": 648,
+    "iconSize": 34,
+    "technologyCount": 69
+  },
+  {
+    "width": 388,
+    "active": "devops",
+    "mode": "mobile",
+    "height": 648,
+    "iconSize": 34,
+    "technologyCount": 69
+  },
+  {
+    "width": 388,
+    "active": "networking",
+    "mode": "mobile",
+    "height": 648,
+    "iconSize": 34,
+    "technologyCount": 69
+  },
+  {
+    "width": 388,
+    "active": "storage",
+    "mode": "mobile",
+    "height": 648,
+    "iconSize": 34,
+    "technologyCount": 69
+  },
+  {
+    "width": 388,
+    "active": "web3",
+    "mode": "mobile",
+    "height": 648,
+    "iconSize": 34,
+    "technologyCount": 69
+  },
+  {
+    "width": 388,
+    "active": "security",
+    "mode": "mobile",
+    "height": 648,
+    "iconSize": 34,
+    "technologyCount": 69
+  },
+  {
+    "width": 388,
+    "active": "systems",
+    "mode": "mobile",
+    "height": 648,
+    "iconSize": 34,
+    "technologyCount": 69
+  },
+  {
+    "width": 412,
+    "active": null,
+    "mode": "mobile",
+    "height": 436,
+    "iconSize": 34,
+    "technologyCount": 69
+  },
+  {
+    "width": 412,
+    "active": "languages",
+    "mode": "mobile",
+    "height": 836,
+    "iconSize": 34,
+    "technologyCount": 69
+  },
+  {
+    "width": 412,
+    "active": "ai",
+    "mode": "mobile",
+    "height": 672,
+    "iconSize": 34,
+    "technologyCount": 69
+  },
+  {
+    "width": 412,
+    "active": "compute",
+    "mode": "mobile",
+    "height": 672,
+    "iconSize": 34,
+    "technologyCount": 69
+  },
+  {
+    "width": 412,
+    "active": "observability",
+    "mode": "mobile",
+    "height": 672,
+    "iconSize": 34,
+    "technologyCount": 69
+  },
+  {
+    "width": 412,
+    "active": "devops",
+    "mode": "mobile",
+    "height": 672,
+    "iconSize": 34,
+    "technologyCount": 69
+  },
+  {
+    "width": 412,
+    "active": "networking",
+    "mode": "mobile",
+    "height": 672,
+    "iconSize": 34,
+    "technologyCount": 69
+  },
+  {
+    "width": 412,
+    "active": "storage",
+    "mode": "mobile",
+    "height": 672,
+    "iconSize": 34,
+    "technologyCount": 69
+  },
+  {
+    "width": 412,
+    "active": "web3",
+    "mode": "mobile",
+    "height": 672,
+    "iconSize": 34,
+    "technologyCount": 69
+  },
+  {
+    "width": 412,
+    "active": "security",
+    "mode": "mobile",
+    "height": 672,
+    "iconSize": 34,
+    "technologyCount": 69
+  },
+  {
+    "width": 412,
+    "active": "systems",
+    "mode": "mobile",
+    "height": 672,
+    "iconSize": 34,
+    "technologyCount": 69
+  },
+  {
+    "width": 428,
+    "active": null,
+    "mode": "mobile",
+    "height": 452,
+    "iconSize": 34,
+    "technologyCount": 69
+  },
+  {
+    "width": 428,
+    "active": "languages",
+    "mode": "mobile",
+    "height": 852,
+    "iconSize": 34,
+    "technologyCount": 69
+  },
+  {
+    "width": 428,
+    "active": "ai",
+    "mode": "mobile",
+    "height": 688,
+    "iconSize": 34,
+    "technologyCount": 69
+  },
+  {
+    "width": 428,
+    "active": "compute",
+    "mode": "mobile",
+    "height": 688,
+    "iconSize": 34,
+    "technologyCount": 69
+  },
+  {
+    "width": 428,
+    "active": "observability",
+    "mode": "mobile",
+    "height": 688,
+    "iconSize": 34,
+    "technologyCount": 69
+  },
+  {
+    "width": 428,
+    "active": "devops",
+    "mode": "mobile",
+    "height": 688,
+    "iconSize": 34,
+    "technologyCount": 69
+  },
+  {
+    "width": 428,
+    "active": "networking",
+    "mode": "mobile",
+    "height": 688,
+    "iconSize": 34,
+    "technologyCount": 69
+  },
+  {
+    "width": 428,
+    "active": "storage",
+    "mode": "mobile",
+    "height": 688,
+    "iconSize": 34,
+    "technologyCount": 69
+  },
+  {
+    "width": 428,
+    "active": "web3",
+    "mode": "mobile",
+    "height": 688,
+    "iconSize": 34,
+    "technologyCount": 69
+  },
+  {
+    "width": 428,
+    "active": "security",
+    "mode": "mobile",
+    "height": 688,
+    "iconSize": 34,
+    "technologyCount": 69
+  },
+  {
+    "width": 428,
+    "active": "systems",
+    "mode": "mobile",
+    "height": 688,
+    "iconSize": 34,
+    "technologyCount": 69
+  },
+  {
+    "width": 766,
+    "active": null,
+    "mode": "complete",
+    "height": 766,
+    "iconSize": 16,
+    "technologyCount": 69
+  },
+  {
+    "width": 940,
+    "active": null,
+    "mode": "complete",
+    "height": 940,
+    "iconSize": 24,
+    "technologyCount": 69
+  },
+  {
+    "width": 1176,
+    "active": null,
+    "mode": "complete",
+    "height": 1176,
+    "iconSize": 30,
+    "technologyCount": 69
+  },
+  {
+    "width": 1320,
+    "active": null,
+    "mode": "complete",
+    "height": 1320,
+    "iconSize": 34,
+    "technologyCount": 69
+  },
+  {
+    "width": 1760,
+    "active": null,
+    "mode": "complete",
+    "height": 1320,
+    "iconSize": 34,
+    "technologyCount": 69
+  },
+  {
+    "width": 2340,
+    "active": null,
+    "mode": "complete",
+    "height": 1320,
+    "iconSize": 34,
+    "technologyCount": 69
+  }
+]

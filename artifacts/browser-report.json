@@ -1,0 +1,261 @@
+{
+  "browsers": [
+    {
+      "name": "chromium",
+      "checks": [
+        {
+          "width": 320,
+          "overflow": false
+        },
+        {
+          "width": 360,
+          "overflow": false
+        },
+        {
+          "width": 375,
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "overflow": false
+        },
+        {
+          "width": 414,
+          "overflow": false
+        },
+        {
+          "width": 768,
+          "overflow": false
+        },
+        {
+          "width": 1024,
+          "overflow": false
+        },
+        {
+          "width": 1280,
+          "overflow": false
+        },
+        {
+          "width": 1440,
+          "overflow": false
+        },
+        {
+          "width": 1920,
+          "overflow": false
+        },
+        {
+          "width": 2560,
+          "overflow": false
+        }
+      ],
+      "interactions": "passed",
+      "landscape": "passed",
+      "keyboard": "passed",
+      "reducedMotion": "passed"
+    },
+    {
+      "name": "firefox",
+      "checks": [
+        {
+          "width": 320,
+          "overflow": false
+        },
+        {
+          "width": 360,
+          "overflow": false
+        },
+        {
+          "width": 375,
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "overflow": false
+        },
+        {
+          "width": 414,
+          "overflow": false
+        },
+        {
+          "width": 768,
+          "overflow": false
+        },
+        {
+          "width": 1024,
+          "overflow": false
+        },
+        {
+          "width": 1280,
+          "overflow": false
+        },
+        {
+          "width": 1440,
+          "overflow": false
+        },
+        {
+          "width": 1920,
+          "overflow": false
+        },
+        {
+          "width": 2560,
+          "overflow": false
+        }
+      ],
+      "interactions": "passed",
+      "landscape": "passed",
+      "keyboard": "passed",
+      "reducedMotion": "passed"
+    },
+    {
+      "name": "webkit",
+      "checks": [
+        {
+          "width": 320,
+          "overflow": false
+        },
+        {
+          "width": 360,
+          "overflow": false
+        },
+        {
+          "width": 375,
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "overflow": false
+        },
+        {
+          "width": 414,
+          "overflow": false
+        },
+        {
+          "width": 768,
+          "overflow": false
+        },
+        {
+          "width": 1024,
+          "overflow": false
+        },
+        {
+          "width": 1280,
+          "overflow": false
+        },
+        {
+          "width": 1440,
+          "overflow": false
+        },
+        {
+          "width": 1920,
+          "overflow": false
+        },
+        {
+          "width": 2560,
+          "overflow": false
+        }
+      ],
+      "interactions": "passed",
+      "landscape": "passed",
+      "keyboard": "passed",
+      "reducedMotion": "passed"
+    }
+  ],
+  "routes": [
+    {
+      "route": "/",
+      "status": 200
+    },
+    {
+      "route": "/blog",
+      "status": 200
+    },
+    {
+      "route": "/blog/self-hosted-data-platform",
+      "status": 200
+    },
+    {
+      "route": "/sitemap.xml",
+      "status": 200
+    },
+    {
+      "route": "/robots.txt",
+      "status": 200
+    },
+    {
+      "route": "/icon.svg",
+      "status": 200
+    },
+    {
+      "route": "/opengraph-image",
+      "status": 200
+    },
+    {
+      "route": "/blog/opengraph-image",
+      "status": 200
+    },
+    {
+      "route": "/blog/self-hosted-data-platform/opengraph-image",
+      "status": 200
+    },
+    {
+      "route": "/blog/cicd-pipeline",
+      "status": 404
+    },
+    {
+      "route": "/blog/kubernetes-ha-cluster",
+      "status": 404
+    },
+    {
+      "route": "/missing-page",
+      "status": 404
+    }
+  ],
+  "errors": [],
+  "accessibility": [
+    {
+      "browser": "chromium",
+      "route": "/",
+      "violations": []
+    },
+    {
+      "browser": "chromium",
+      "route": "/blog",
+      "violations": []
+    },
+    {
+      "browser": "chromium",
+      "route": "/blog/self-hosted-data-platform",
+      "violations": []
+    },
+    {
+      "browser": "firefox",
+      "route": "/",
+      "violations": []
+    },
+    {
+      "browser": "firefox",
+      "route": "/blog",
+      "violations": []
+    },
+    {
+      "browser": "firefox",
+      "route": "/blog/self-hosted-data-platform",
+      "violations": []
+    },
+    {
+      "browser": "webkit",
+      "route": "/",
+      "violations": []
+    },
+    {
+      "browser": "webkit",
+      "route": "/blog",
+      "violations": []
+    },
+    {
+      "browser": "webkit",
+      "route": "/blog/self-hosted-data-platform",
+      "violations": []
+    }
+  ]
+}

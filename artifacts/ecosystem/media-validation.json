@@ -1,0 +1,17 @@
+{
+  "formationImages": 20,
+  "recordings": [
+    {
+      "file": "desktop-energy-cycle.webm",
+      "duration": 10.68,
+      "width": 1280,
+      "height": 1280
+    },
+    {
+      "file": "mobile-energy-cycle.webm",
+      "duration": 11.24,
+      "width": 390,
+      "height": 844
+    }
+  ]
+}

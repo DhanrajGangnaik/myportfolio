@@ -1,0 +1,68 @@
+[
+  {
+    "browser": "chromium",
+    "widths": [
+      1440,
+      1024,
+      768,
+      390,
+      320,
+      844
+    ],
+    "categories": 12,
+    "geometry": "zero collisions",
+    "rotation": "clockwise/counter-clockwise and upright",
+    "pauseResume": "passed",
+    "reducedMotion": "stationary",
+    "rapidSwitch": "passed",
+    "offscreenSuspension": "passed",
+    "nativeHiddenTab": "headless tabs remain visible; visibilitychange path verified separately",
+    "touch": "passed",
+    "accessibility": "zero violations",
+    "consoleErrors": []
+  },
+  {
+    "browser": "firefox",
+    "widths": [
+      1440,
+      1024,
+      768,
+      390,
+      320,
+      844
+    ],
+    "categories": 12,
+    "geometry": "zero collisions",
+    "rotation": "clockwise/counter-clockwise and upright",
+    "pauseResume": "passed",
+    "reducedMotion": "stationary",
+    "rapidSwitch": "passed",
+    "offscreenSuspension": "passed",
+    "nativeHiddenTab": "headless tabs remain visible; visibilitychange path verified separately",
+    "touch": "passed",
+    "accessibility": "zero violations",
+    "consoleErrors": []
+  },
+  {
+    "browser": "webkit",
+    "widths": [
+      1440,
+      1024,
+      768,
+      390,
+      320,
+      844
+    ],
+    "categories": 12,
+    "geometry": "zero collisions",
+    "rotation": "clockwise/counter-clockwise and upright",
+    "pauseResume": "passed",
+    "reducedMotion": "stationary",
+    "rapidSwitch": "passed",
+    "offscreenSuspension": "passed",
+    "nativeHiddenTab": "headless tabs remain visible; visibilitychange path verified separately",
+    "touch": "passed",
+    "accessibility": "zero violations",
+    "consoleErrors": []
+  }
+]

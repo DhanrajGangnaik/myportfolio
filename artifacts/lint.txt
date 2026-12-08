@@ -1,0 +1,10 @@
+
+> portfolio@0.1.0 lint
+> eslint .
+
+
+/Users/dhanrajgangnaik/Github/myportfolio/.content-collections/generated/allPosts.js
+  2:1  warning  Assign array to a variable before exporting as module default  import/no-anonymous-default-export
+
+✖ 1 problem (0 errors, 1 warning)
+

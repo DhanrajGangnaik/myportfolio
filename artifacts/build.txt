@@ -1,0 +1,38 @@
+
+> portfolio@0.1.0 build
+> next build
+
+Starting content-collections content-collections.ts
+build started ...
+... finished build of 1 collection and 3 documents in 7ms
+▲ Next.js 16.1.1 (Turbopack)
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 2.2s
+  Running TypeScript ...
+  Collecting page data using 17 workers ...
+  Generating static pages using 17 workers (0/11) ...
+  Generating static pages using 17 workers (2/11) 
+  Generating static pages using 17 workers (5/11) 
+  Generating static pages using 17 workers (8/11) 
+✓ Generating static pages using 17 workers (11/11) in 707.9ms
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+├ ○ /blog
+├ ● /blog/[slug]
+│ └ /blog/self-hosted-data-platform
+├ ƒ /blog/[slug]/opengraph-image
+├ ○ /blog/opengraph-image
+├ ○ /icon.svg
+├ ○ /opengraph-image
+├ ○ /robots.txt
+└ ○ /sitemap.xml
+
+
+○  (Static)   prerendered as static content
+●  (SSG)      prerendered as static HTML (uses generateStaticParams)
+ƒ  (Dynamic)  server-rendered on demand
+

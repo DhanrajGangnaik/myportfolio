@@ -1,172 +1,97 @@
- 
 import { ImageResponse } from "next/og";
-import { DATA } from "@/data/resume";
-
-export const runtime = "edge";
-
-export const alt = DATA.name;
-export const size = {
-    width: 1200,
-    height: 630,
-};
+import { readFile } from "node:fs/promises";
+import { join } from "node:path";
+export const alt = "Dhanraj Gangnaik — Engineering / Exploration";
+export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
-
-const getFontData = async () => {
-    try {
-        const [cabinetGrotesk, clashDisplay] = await Promise.all([
-            fetch(
-                new URL("../../public/fonts/CabinetGrotesk-Medium.ttf", import.meta.url)
-            ).then((res) => res.arrayBuffer()),
-            fetch(
-                new URL("../../public/fonts/ClashDisplay-Semibold.ttf", import.meta.url)
-            ).then((res) => res.arrayBuffer()),
-        ]);
-        return { cabinetGrotesk, clashDisplay };
-    } catch (error) {
-        console.error("Failed to load fonts:", error);
-        return null;
-    }
-};
-
-const styles = {
-    outerWrapper: {
-        height: "100%",
-        width: "100%",
-        display: "flex",
-        flexDirection: "column",
-        backgroundColor: "#ffffff",
-        position: "relative",
-    },
-    middleWrapper: {
-        height: "100%",
-        width: "100%",
-        display: "flex",
-        flexDirection: "column",
-        backgroundColor: "#ffffff",
-        position: "relative",
-        padding: "40px",
-    },
-    wrapper: {
-        height: "100%",
-        width: "100%",
-        display: "flex",
-        flexDirection: "column",
-        backgroundColor: "#fafafa",
-        position: "relative",
-        padding: "40px",
-        border: "1px solid #e5e5e5",
-        borderRadius: "12px",
-    },
-    imageSection: {
-        position: "absolute",
-        top: "40px",
-        left: "40px",
-        display: "flex",
-        alignItems: "center",
-        zIndex: "2",
-    },
-    mainContainer: {
-        display: "flex",
-        flexDirection: "column",
-        alignItems: "flex-start",
-        justifyContent: "flex-end",
-        height: "100%",
-        width: "100%",
-        position: "relative",
-        zIndex: "1",
-    },
-    image: {
-        width: "140px",
-        height: "140px",
-        borderRadius: "24px",
-        border: "4px solid #e5e5e5",
-        objectFit: "cover",
-    },
-    title: {
-        fontFamily: "Clash Display",
-        fontSize: "48px",
-        fontWeight: "600",
-        lineHeight: "1.1",
-        textAlign: "left",
-        color: "#000000",
-        marginBottom: "16px",
-        letterSpacing: "-0.02em",
-        maxWidth: "900px",
-    },
-    description: {
-        fontSize: "20px",
-        fontWeight: "400",
-        lineHeight: "1.5",
-        textAlign: "left",
-        maxWidth: "800px",
-        color: "#404040",
-        marginBottom: "32px",
-        textWrap: "balance",
-    },
-} as const;
-
 export default async function Image() {
-    try {
-        const fontData = await getFontData();
-        const imageUrl = DATA.avatarUrl
-            ? new URL(DATA.avatarUrl, DATA.url).toString()
-            : undefined;
-
-        return new ImageResponse(
-            (
-                <div style={styles.outerWrapper}>
-                    <div style={styles.middleWrapper}>
-                        <div style={styles.wrapper}>
-                            {imageUrl && (
-                                <div style={styles.imageSection}>
-                                    <img src={imageUrl} alt={DATA.name} style={styles.image} />
-                                </div>
-                            )}
-                            <div style={styles.mainContainer}>
-                                <div style={styles.title}>{DATA.name}</div>
-                                {DATA.description && (
-                                    <div style={styles.description}>{DATA.description}</div>
-                                )}
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            ),
-            {
-                ...size,
-                fonts: fontData
-                    ? [
-                        {
-                            name: "Cabinet Grotesk",
-                            data: fontData.cabinetGrotesk,
-                            weight: 400,
-                            style: "normal",
-                        },
-                        {
-                            name: "Cabinet Grotesk",
-                            data: fontData.cabinetGrotesk,
-                            weight: 700,
-                            style: "normal",
-                        },
-                        {
-                            name: "Clash Display",
-                            data: fontData.clashDisplay,
-                            weight: 600,
-                            style: "normal",
-                        },
-                    ]
-                    : undefined,
-            }
-        );
-    } catch (error) {
-        console.error("Error generating OpenGraph image:", error);
-        return new Response(
-            `Failed to generate image: ${error instanceof Error ? error.message : "Unknown error"}`,
-            {
-                status: 500,
-            }
-        );
-    }
+  const font = await readFile(
+    join(process.cwd(), "public/fonts/ClashDisplay-Semibold.ttf"),
+  );
+  return new ImageResponse(
+    <div
+      style={{
+        display: "flex",
+        width: "100%",
+        height: "100%",
+        background: "#151618",
+        color: "#FAFAFA",
+        padding: 50,
+        position: "relative",
+        flexDirection: "column",
+        justifyContent: "space-between",
+      }}
+    >
+      <div
+        style={{
+          display: "flex",
+          fontSize: 16,
+          letterSpacing: 4,
+          borderBottom: "1px solid #303136",
+          paddingBottom: 20,
+        }}
+      >
+        DG / ENGINEERING & EXPLORATION
+      </div>
+      <div
+        style={{
+          display: "flex",
+          position: "absolute",
+          right: 90,
+          top: 100,
+          width: 360,
+          height: 360,
+          borderRadius: "50%",
+          border: "1px solid #303136",
+          background:
+            "linear-gradient(135deg,#00D9FF,#7900CF 40%,#E6009D 65%,#FF7618)",
+          transform: "rotate(-28deg)",
+        }}
+      >
+        <div
+          style={{
+            display: "flex",
+            position: "absolute",
+            top: 82,
+            left: 82,
+            width: 194,
+            height: 194,
+            borderRadius: "50%",
+            background: "#151618",
+          }}
+        />
+      </div>
+      <div
+        style={{
+          display: "flex",
+          flexDirection: "column",
+          fontSize: 116,
+          fontFamily: "Clash",
+          fontWeight: 600,
+          letterSpacing: -7,
+          lineHeight: 0.95,
+        }}
+      >
+        <span>DHANRAJ</span>
+        <span>GANGNAIK.</span>
+      </div>
+      <div
+        style={{
+          display: "flex",
+          justifyContent: "space-between",
+          fontSize: 17,
+          borderTop: "1px solid #303136",
+          paddingTop: 20,
+          color: "#A1A1AA",
+        }}
+      >
+        <span>ENGINEER. BUILDER. EXPLORER.</span>
+        <span>dhanrajgangnaik.dev ↗</span>
+      </div>
+    </div>,
+    {
+      ...size,
+      fonts: [{ name: "Clash", data: font, weight: 600, style: "normal" }],
+    },
+  );
 }
-
-

@@ -1,0 +1,131 @@
+{
+  "collection": "Simple Icons (local SVG assets; not a runtime dependency)",
+  "usage": "Unmodified brand geometry and official brand colours in non-interactive icon tiles with accessible image alternative text. Logos identify the verified laboratory technologies; no endorsement is implied.",
+  "assets": [
+    {
+      "name": "Proxmox",
+      "path": "public/logos/proxmox.svg",
+      "colour": "#E57000",
+      "source": "https://simpleicons.org/?q=proxmox",
+      "guidelines": "https://www.proxmox.com/en/news/media-kit",
+      "treatment": "Symbol-only Simple Icons variant in its brand orange; no wordmark or link."
+    },
+    {
+      "name": "Linux",
+      "path": "public/logos/linux.svg",
+      "colour": "#FCC624",
+      "source": "https://www.linuxfoundation.org/the-linux-mark/",
+      "guidelines": null
+    },
+    {
+      "name": "Talos",
+      "path": "public/logos/talos.svg",
+      "colour": "#FF7300",
+      "source": "https://github.com/siderolabs/talos/blob/e3fda049fee62f3c5cef4ae08eaf848826a6dbed/website/assets/icons/logo.svg",
+      "guidelines": null
+    },
+    {
+      "name": "NGINX",
+      "path": "public/logos/nginx.svg",
+      "colour": "#009639",
+      "source": "https://www.nginx.com/press/",
+      "guidelines": "https://www.nginx.com/press/"
+    },
+    {
+      "name": "Timescale",
+      "path": "public/logos/timescale.svg",
+      "colour": "#FDB515",
+      "source": "https://www.timescale.com",
+      "guidelines": null
+    },
+    {
+      "name": "ClickHouse",
+      "path": "public/logos/clickhouse.svg",
+      "colour": "#FFCC01",
+      "source": "https://github.com/ClickHouse/ClickHouse/blob/12bd453a43819176d25ecf247033f6cb1af54beb/website/images/logo-clickhouse.svg",
+      "guidelines": null
+    },
+    {
+      "name": "Prometheus",
+      "path": "public/logos/prometheus.svg",
+      "colour": "#E6522C",
+      "source": "https://prometheus.io",
+      "guidelines": null
+    },
+    {
+      "name": "Grafana",
+      "path": "public/logos/grafana.svg",
+      "colour": "#F46800",
+      "source": "https://grafana.com",
+      "guidelines": null
+    },
+    {
+      "name": "Docker",
+      "path": "public/logos/docker.svg",
+      "colour": "#6172FF",
+      "source": "https://www.docker.com/company/newsroom/media-resources/",
+      "guidelines": "https://www.docker.com/company/newsroom/media-resources/"
+    },
+    {
+      "name": "Kubernetes",
+      "path": "public/logos/kubernetes.svg",
+      "colour": "#326CE5",
+      "source": "https://github.com/kubernetes/kubernetes/tree/cac53883f4714452f3084a22e4be20d042a9df33/logo",
+      "guidelines": null
+    },
+    {
+      "name": "MetalLB",
+      "path": "public/logos/metallb.svg",
+      "source": "https://raw.githubusercontent.com/metallb/metallb/main/website/static/images/logo/metallb-blue.svg"
+    },
+    {
+      "name": "PostgreSQL",
+      "path": "public/logos/postgresql.svg",
+      "source": "https://wiki.postgresql.org/images/a/a4/PostgreSQL_logo.3colors.svg",
+      "guidelines": "https://www.postgresql.org/about/policies/trademarks/"
+    },
+    {
+      "name": "Ubuntu",
+      "path": "public/logos/ubuntu.svg",
+      "colour": "#E95420",
+      "source": "https://design.ubuntu.com/resources",
+      "guidelines": "https://design.ubuntu.com/brand"
+    },
+    {
+      "name": "NVIDIA",
+      "path": "public/logos/nvidia.svg",
+      "colour": "#76B900",
+      "source": "https://www.nvidia.com/en-us",
+      "guidelines": null
+    },
+    {
+      "name": "HAProxy",
+      "path": "public/logos/haproxy.svg",
+      "colour": "#169BD6",
+      "source": "https://github.com/simple-icons/simple-icons/pull/15025#issuecomment-5835041111",
+      "guidelines": null
+    },
+    {
+      "name": "Ethereum",
+      "path": "public/logos/ethereum.png",
+      "colour": "#3C3C3D",
+      "source": "https://raw.githubusercontent.com/ethereum/ethereum-org-website/dev/public/images/eth-logo-grey.png",
+      "guidelines": null,
+      "treatment": "Unmodified official grey symbol with transparent background, suitable for dark tiles."
+    },
+    {
+      "name": "Solana",
+      "path": "public/logos/solana.svg",
+      "colour": "#9945FF",
+      "source": "https://solana.com/branding",
+      "guidelines": "https://solana.com/branding"
+    },
+    {
+      "name": "Technitium DNS",
+      "path": "public/logos/technitium.png",
+      "source": "https://raw.githubusercontent.com/TechnitiumSoftware/DnsServer/master/DnsServerCore/www/img/logo.png",
+      "treatment": "Official unchanged 48x48 PNG; the project repository does not offer an equivalent brand SVG."
+    }
+  ],
+  "evidence": "The user explicitly confirmed Ubuntu, NVIDIA, HAProxy, Technitium DNS, Ethereum and Solana as laboratory technologies in this session; all other displayed technologies are documented in the existing portfolio."
+}

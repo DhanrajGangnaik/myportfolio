@@ -1,0 +1,131 @@
+[
+  {
+    "browser": "chromium",
+    "widths": [
+      {
+        "width": 320,
+        "source": "chromatic-sculpture-560.webp"
+      },
+      {
+        "width": 390,
+        "source": "chromatic-sculpture-560.webp"
+      },
+      {
+        "width": 580,
+        "source": "chromatic-sculpture-560.webp"
+      },
+      {
+        "width": 768,
+        "source": "chromatic-sculpture-960.webp"
+      },
+      {
+        "width": 800,
+        "source": "chromatic-sculpture-960.webp"
+      },
+      {
+        "width": 1024,
+        "source": "chromatic-sculpture-960.webp"
+      },
+      {
+        "width": 1440,
+        "source": "chromatic-sculpture-960.webp"
+      },
+      {
+        "width": 1920,
+        "source": "chromatic-sculpture-1094.webp"
+      }
+    ],
+    "lifecycle": "offscreen and simulated visibility change passed",
+    "reducedMotion": "passed",
+    "noJavaScript": "passed",
+    "noWebGL": "passed",
+    "lowPower": "passed",
+    "errors": []
+  },
+  {
+    "browser": "firefox",
+    "widths": [
+      {
+        "width": 320,
+        "source": "chromatic-sculpture-560.webp"
+      },
+      {
+        "width": 390,
+        "source": "chromatic-sculpture-560.webp"
+      },
+      {
+        "width": 580,
+        "source": "chromatic-sculpture-560.webp"
+      },
+      {
+        "width": 768,
+        "source": "chromatic-sculpture-960.webp"
+      },
+      {
+        "width": 800,
+        "source": "chromatic-sculpture-960.webp"
+      },
+      {
+        "width": 1024,
+        "source": "chromatic-sculpture-960.webp"
+      },
+      {
+        "width": 1440,
+        "source": "chromatic-sculpture-960.webp"
+      },
+      {
+        "width": 1920,
+        "source": "chromatic-sculpture-1094.webp"
+      }
+    ],
+    "lifecycle": "offscreen and simulated visibility change passed",
+    "reducedMotion": "passed",
+    "noJavaScript": "passed",
+    "noWebGL": "passed",
+    "lowPower": "passed",
+    "errors": []
+  },
+  {
+    "browser": "webkit",
+    "widths": [
+      {
+        "width": 320,
+        "source": "chromatic-sculpture-560.webp"
+      },
+      {
+        "width": 390,
+        "source": "chromatic-sculpture-560.webp"
+      },
+      {
+        "width": 580,
+        "source": "chromatic-sculpture-560.webp"
+      },
+      {
+        "width": 768,
+        "source": "chromatic-sculpture-960.webp"
+      },
+      {
+        "width": 800,
+        "source": "chromatic-sculpture-960.webp"
+      },
+      {
+        "width": 1024,
+        "source": "chromatic-sculpture-960.webp"
+      },
+      {
+        "width": 1440,
+        "source": "chromatic-sculpture-960.webp"
+      },
+      {
+        "width": 1920,
+        "source": "chromatic-sculpture-1094.webp"
+      }
+    ],
+    "lifecycle": "offscreen and simulated visibility change passed",
+    "reducedMotion": "passed",
+    "noJavaScript": "passed",
+    "noWebGL": "passed",
+    "lowPower": "passed",
+    "errors": []
+  }
+]

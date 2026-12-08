@@ -26,3 +26,16 @@ The goal of this portfolio is to demonstrate **real infrastructure work**, not j
 
 
 
+
+## Local development
+
+Use the Node version declared in `package.json`, then run:
+
+```sh
+pnpm install --frozen-lockfile
+pnpm dev
+```
+
+Open http://localhost:3000. The existing Next.js standalone output and Dockerfile are retained.
+
+See [implementation and validation notes](docs/IMPLEMENTATION.md) and [deployment and rollback](docs/DEPLOYMENT.md).

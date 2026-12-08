@@ -1,0 +1,329 @@
+[
+  {
+    "browser": "chromium",
+    "checks": [
+      {
+        "width": 320,
+        "mode": "mobile",
+        "domains": 10,
+        "technologies": 69,
+        "collisions": 0,
+        "accessibility": 0
+      },
+      {
+        "width": 360,
+        "mode": "mobile",
+        "domains": 10,
+        "technologies": 69,
+        "collisions": 0,
+        "accessibility": 0
+      },
+      {
+        "width": 375,
+        "mode": "mobile",
+        "domains": 10,
+        "technologies": 69,
+        "collisions": 0,
+        "accessibility": 0
+      },
+      {
+        "width": 390,
+        "mode": "mobile",
+        "domains": 10,
+        "technologies": 69,
+        "collisions": 0,
+        "accessibility": 0
+      },
+      {
+        "width": 414,
+        "mode": "mobile",
+        "domains": 10,
+        "technologies": 69,
+        "collisions": 0,
+        "accessibility": 0
+      },
+      {
+        "width": 430,
+        "mode": "mobile",
+        "domains": 10,
+        "technologies": 69,
+        "collisions": 0,
+        "accessibility": 0
+      },
+      {
+        "width": 768,
+        "mode": "complete",
+        "domains": 10,
+        "technologies": 69,
+        "collisions": 0,
+        "accessibility": 0
+      },
+      {
+        "width": 1024,
+        "mode": "complete",
+        "domains": 10,
+        "technologies": 69,
+        "collisions": 0,
+        "accessibility": 0
+      },
+      {
+        "width": 1280,
+        "mode": "complete",
+        "domains": 10,
+        "technologies": 69,
+        "collisions": 0,
+        "accessibility": 0
+      },
+      {
+        "width": 1440,
+        "mode": "complete",
+        "domains": 10,
+        "technologies": 69,
+        "collisions": 0,
+        "accessibility": 0
+      },
+      {
+        "width": 1920,
+        "mode": "complete",
+        "domains": 10,
+        "technologies": 69,
+        "collisions": 0,
+        "accessibility": 0
+      },
+      {
+        "width": 2560,
+        "mode": "complete",
+        "domains": 10,
+        "technologies": 69,
+        "collisions": 0,
+        "accessibility": 0
+      }
+    ],
+    "keyboard": "passed",
+    "touch": "emulated",
+    "continuousField": true,
+    "propagation": "activation follows arrival",
+    "pauseResume": "passed",
+    "rapidSwitch": "passed",
+    "suspension": "offscreen and visibilitychange handler passed",
+    "errors": []
+  },
+  {
+    "browser": "firefox",
+    "checks": [
+      {
+        "width": 320,
+        "mode": "mobile",
+        "domains": 10,
+        "technologies": 69,
+        "collisions": 0,
+        "accessibility": 0
+      },
+      {
+        "width": 360,
+        "mode": "mobile",
+        "domains": 10,
+        "technologies": 69,
+        "collisions": 0,
+        "accessibility": 0
+      },
+      {
+        "width": 375,
+        "mode": "mobile",
+        "domains": 10,
+        "technologies": 69,
+        "collisions": 0,
+        "accessibility": 0
+      },
+      {
+        "width": 390,
+        "mode": "mobile",
+        "domains": 10,
+        "technologies": 69,
+        "collisions": 0,
+        "accessibility": 0
+      },
+      {
+        "width": 414,
+        "mode": "mobile",
+        "domains": 10,
+        "technologies": 69,
+        "collisions": 0,
+        "accessibility": 0
+      },
+      {
+        "width": 430,
+        "mode": "mobile",
+        "domains": 10,
+        "technologies": 69,
+        "collisions": 0,
+        "accessibility": 0
+      },
+      {
+        "width": 768,
+        "mode": "complete",
+        "domains": 10,
+        "technologies": 69,
+        "collisions": 0,
+        "accessibility": 0
+      },
+      {
+        "width": 1024,
+        "mode": "complete",
+        "domains": 10,
+        "technologies": 69,
+        "collisions": 0,
+        "accessibility": 0
+      },
+      {
+        "width": 1280,
+        "mode": "complete",
+        "domains": 10,
+        "technologies": 69,
+        "collisions": 0,
+        "accessibility": 0
+      },
+      {
+        "width": 1440,
+        "mode": "complete",
+        "domains": 10,
+        "technologies": 69,
+        "collisions": 0,
+        "accessibility": 0
+      },
+      {
+        "width": 1920,
+        "mode": "complete",
+        "domains": 10,
+        "technologies": 69,
+        "collisions": 0,
+        "accessibility": 0
+      },
+      {
+        "width": 2560,
+        "mode": "complete",
+        "domains": 10,
+        "technologies": 69,
+        "collisions": 0,
+        "accessibility": 0
+      }
+    ],
+    "keyboard": "passed",
+    "touch": "emulated",
+    "continuousField": true,
+    "propagation": "activation follows arrival",
+    "pauseResume": "passed",
+    "rapidSwitch": "passed",
+    "suspension": "offscreen and visibilitychange handler passed",
+    "errors": []
+  },
+  {
+    "browser": "webkit",
+    "checks": [
+      {
+        "width": 320,
+        "mode": "mobile",
+        "domains": 10,
+        "technologies": 69,
+        "collisions": 0,
+        "accessibility": 0
+      },
+      {
+        "width": 360,
+        "mode": "mobile",
+        "domains": 10,
+        "technologies": 69,
+        "collisions": 0,
+        "accessibility": 0
+      },
+      {
+        "width": 375,
+        "mode": "mobile",
+        "domains": 10,
+        "technologies": 69,
+        "collisions": 0,
+        "accessibility": 0
+      },
+      {
+        "width": 390,
+        "mode": "mobile",
+        "domains": 10,
+        "technologies": 69,
+        "collisions": 0,
+        "accessibility": 0
+      },
+      {
+        "width": 414,
+        "mode": "mobile",
+        "domains": 10,
+        "technologies": 69,
+        "collisions": 0,
+        "accessibility": 0
+      },
+      {
+        "width": 430,
+        "mode": "mobile",
+        "domains": 10,
+        "technologies": 69,
+        "collisions": 0,
+        "accessibility": 0
+      },
+      {
+        "width": 768,
+        "mode": "complete",
+        "domains": 10,
+        "technologies": 69,
+        "collisions": 0,
+        "accessibility": 0
+      },
+      {
+        "width": 1024,
+        "mode": "complete",
+        "domains": 10,
+        "technologies": 69,
+        "collisions": 0,
+        "accessibility": 0
+      },
+      {
+        "width": 1280,
+        "mode": "complete",
+        "domains": 10,
+        "technologies": 69,
+        "collisions": 0,
+        "accessibility": 0
+      },
+      {
+        "width": 1440,
+        "mode": "complete",
+        "domains": 10,
+        "technologies": 69,
+        "collisions": 0,
+        "accessibility": 0
+      },
+      {
+        "width": 1920,
+        "mode": "complete",
+        "domains": 10,
+        "technologies": 69,
+        "collisions": 0,
+        "accessibility": 0
+      },
+      {
+        "width": 2560,
+        "mode": "complete",
+        "domains": 10,
+        "technologies": 69,
+        "collisions": 0,
+        "accessibility": 0
+      }
+    ],
+    "keyboard": "passed",
+    "touch": "emulated",
+    "continuousField": true,
+    "propagation": "activation follows arrival",
+    "pauseResume": "passed",
+    "rapidSwitch": "passed",
+    "suspension": "offscreen and visibilitychange handler passed",
+    "errors": []
+  }
+]

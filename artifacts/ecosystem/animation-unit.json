@@ -1,0 +1,21 @@
+{
+  "cycles": 10,
+  "reactions": 53,
+  "uniqueSignatures": 53,
+  "families": [
+    6,
+    7,
+    0,
+    3,
+    9,
+    1,
+    5,
+    4,
+    8,
+    2
+  ],
+  "activation": "synchronized to front arrival",
+  "interruptions": "passed",
+  "formationHandoffs": "continuous",
+  "visibleSourceAttachments": 512
+}

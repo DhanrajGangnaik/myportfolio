@@ -1,0 +1,95 @@
+{
+  "permission": "User confirmed rights-holder permission in this conversation.",
+  "results": [
+    {
+      "browser": "chromium",
+      "websiteMediaStatus": "configured",
+      "media": {
+        "duration": 9.4,
+        "width": 720,
+        "height": 720,
+        "muted": true,
+        "loop": true,
+        "inline": true,
+        "controls": false,
+        "fit": "contain",
+        "filter": "none",
+        "transform": "none"
+      },
+      "playback": "passed",
+      "autoplay": "Muted autoplay passed",
+      "loop": "passed",
+      "mobilePlayback": "passed",
+      "offscreenPause": "passed",
+      "reducedMotion": "passed",
+      "visibility": "simulated event passed",
+      "widths": [
+        320,
+        390,
+        768,
+        1440
+      ],
+      "errors": []
+    },
+    {
+      "browser": "firefox",
+      "websiteMediaStatus": "configured",
+      "media": {
+        "duration": 9.4,
+        "width": 720,
+        "height": 720,
+        "muted": true,
+        "loop": true,
+        "inline": true,
+        "controls": false,
+        "fit": "contain",
+        "filter": "none",
+        "transform": "none"
+      },
+      "playback": "passed",
+      "autoplay": "Muted autoplay passed",
+      "loop": "passed",
+      "mobilePlayback": "passed",
+      "offscreenPause": "passed",
+      "reducedMotion": "passed",
+      "visibility": "simulated event passed",
+      "widths": [
+        320,
+        390,
+        768,
+        1440
+      ],
+      "errors": []
+    },
+    {
+      "browser": "webkit",
+      "websiteMediaStatus": "configured",
+      "media": {
+        "duration": 9.4,
+        "width": 720,
+        "height": 720,
+        "muted": true,
+        "loop": true,
+        "inline": true,
+        "controls": false,
+        "fit": "contain",
+        "filter": "none",
+        "transform": "none"
+      },
+      "playback": "passed",
+      "autoplay": "Browser policy blocked autoplay; first-interaction retry passed",
+      "loop": "passed",
+      "mobilePlayback": "passed",
+      "offscreenPause": "passed",
+      "reducedMotion": "passed",
+      "visibility": "simulated event passed",
+      "widths": [
+        320,
+        390,
+        768,
+        1440
+      ],
+      "errors": []
+    }
+  ]
+}

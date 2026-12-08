@@ -1,0 +1,628 @@
+{
+  "notes": [
+    "Brand marks remain the property of their owners. Inclusion identifies technology, not endorsement.",
+    "Experience status is based on repository evidence or explicit user confirmation. Suggested additions are marked exploration.",
+    "Llama uses the Meta mark; CUDA uses NVIDIA; ESP32 uses Espressif. Hugging Face libraries share one organization mark.",
+    "Existing lab logo provenance remains in laboratory-logo-sources.json."
+  ],
+  "assets": [
+    {
+      "technology": "HTML5",
+      "path": "public/logos/stack-html5.svg",
+      "source": "https://github.com/devicons/devicon/blob/master/icons/html5/html5-original.svg",
+      "treatment": "Original brand artwork"
+    },
+    {
+      "technology": "CSS3",
+      "path": "public/logos/stack-css3.svg",
+      "source": "https://github.com/devicons/devicon/blob/master/icons/css3/css3-original.svg",
+      "treatment": "Original brand artwork"
+    },
+    {
+      "technology": "JavaScript",
+      "path": "public/logos/stack-javascript.svg",
+      "source": "https://github.com/devicons/devicon/blob/master/icons/javascript/javascript-original.svg",
+      "treatment": "Original brand artwork"
+    },
+    {
+      "technology": "Java",
+      "path": "public/logos/stack-java.svg",
+      "source": "https://github.com/devicons/devicon/blob/master/icons/java/java-original.svg",
+      "treatment": "Original brand artwork"
+    },
+    {
+      "technology": "Python",
+      "path": "public/logos/stack-python.svg",
+      "source": "https://github.com/devicons/devicon/blob/master/icons/python/python-original.svg",
+      "treatment": "Original brand artwork"
+    },
+    {
+      "technology": "Solidity",
+      "path": "public/logos/stack-solidity.svg",
+      "source": "https://docs.soliditylang.org/en/v0.8.6/brand-guide.html",
+      "treatment": "Standard monochrome light variant for the dark exhibit"
+    },
+    {
+      "technology": "Rust",
+      "path": "public/logos/stack-rust.svg",
+      "source": "https://www.rust-lang.org",
+      "treatment": "Standard monochrome light variant for the dark exhibit"
+    },
+    {
+      "technology": "TypeScript",
+      "path": "public/logos/stack-typescript.svg",
+      "source": "https://github.com/devicons/devicon/blob/master/icons/typescript/typescript-original.svg",
+      "treatment": "Original brand artwork"
+    },
+    {
+      "technology": "Bash",
+      "path": "public/logos/stack-bash.svg",
+      "source": "https://github.com/devicons/devicon/blob/master/icons/bash/bash-original.svg",
+      "treatment": "Original brand artwork"
+    },
+    {
+      "technology": "Go",
+      "path": "public/logos/stack-go.svg",
+      "source": "https://github.com/devicons/devicon/blob/master/icons/go/go-original.svg",
+      "treatment": "Original brand artwork"
+    },
+    {
+      "technology": "Llama",
+      "path": "public/logos/stack-llama.svg",
+      "source": "https://www.meta.com",
+      "treatment": "Brand-colour Simple Icons vector"
+    },
+    {
+      "technology": "Qwen",
+      "path": "public/logos/stack-qwen.svg",
+      "source": "https://qwen.ai",
+      "treatment": "Brand-colour Simple Icons vector"
+    },
+    {
+      "technology": "Ollama",
+      "path": "public/logos/stack-ollama.svg",
+      "source": "https://github.com/ollama/ollama/issues/2152#issuecomment-1905286922",
+      "treatment": "Standard monochrome light variant for the dark exhibit"
+    },
+    {
+      "technology": "MLflow",
+      "path": "public/logos/stack-mlflow.svg",
+      "source": "https://github.com/mlflow/mlflow/blob/855881f93703b15ffe643003fb4d7c84f0ec2502/assets/icon.svg",
+      "treatment": "Brand-colour Simple Icons vector"
+    },
+    {
+      "technology": "PyTorch",
+      "path": "public/logos/stack-pytorch.svg",
+      "source": "https://github.com/devicons/devicon/blob/master/icons/pytorch/pytorch-original.svg",
+      "treatment": "Original brand artwork"
+    },
+    {
+      "technology": "Hugging Face",
+      "path": "public/logos/stack-huggingface.svg",
+      "source": "https://github.com/devicons/devicon/blob/master/icons/huggingface/huggingface-original.svg",
+      "treatment": "Original brand artwork"
+    },
+    {
+      "technology": "NVIDIA CUDA",
+      "path": "public/logos/stack-cuda.svg",
+      "source": "https://www.nvidia.com/en-us",
+      "treatment": "Brand-colour Simple Icons vector"
+    },
+    {
+      "technology": "Proxmox",
+      "path": "public/logos/proxmox.svg",
+      "source": "See docs/laboratory-logo-sources.json",
+      "treatment": "Original brand artwork"
+    },
+    {
+      "technology": "Docker",
+      "path": "public/logos/docker.svg",
+      "source": "See docs/laboratory-logo-sources.json",
+      "treatment": "Original brand artwork"
+    },
+    {
+      "technology": "Kubernetes",
+      "path": "public/logos/kubernetes.svg",
+      "source": "See docs/laboratory-logo-sources.json",
+      "treatment": "Original brand artwork"
+    },
+    {
+      "technology": "AWS",
+      "path": "public/logos/stack-aws.svg",
+      "source": "https://github.com/devicons/devicon/blob/master/icons/amazonwebservices/amazonwebservices-original.svg",
+      "treatment": "Original brand artwork"
+    },
+    {
+      "technology": "Microsoft Azure",
+      "path": "public/logos/stack-azure.svg",
+      "source": "https://github.com/devicons/devicon/blob/master/icons/azure/azure-original.svg",
+      "treatment": "Original brand artwork"
+    },
+    {
+      "technology": "Google Cloud",
+      "path": "public/logos/stack-googlecloud.svg",
+      "source": "https://github.com/devicons/devicon/blob/master/icons/googlecloud/googlecloud-original.svg",
+      "treatment": "Original brand artwork"
+    },
+    {
+      "technology": "NVIDIA",
+      "path": "public/logos/nvidia.svg",
+      "source": "See docs/laboratory-logo-sources.json",
+      "treatment": "Original brand artwork"
+    },
+    {
+      "technology": "Prometheus",
+      "path": "public/logos/prometheus.svg",
+      "source": "See docs/laboratory-logo-sources.json",
+      "treatment": "Original brand artwork"
+    },
+    {
+      "technology": "Grafana",
+      "path": "public/logos/grafana.svg",
+      "source": "See docs/laboratory-logo-sources.json",
+      "treatment": "Original brand artwork"
+    },
+    {
+      "technology": "Uptime Kuma",
+      "path": "public/logos/stack-uptimekuma.svg",
+      "source": "https://uptime.kuma.pet",
+      "treatment": "Brand-colour Simple Icons vector"
+    },
+    {
+      "technology": "Elasticsearch",
+      "path": "public/logos/stack-elasticsearch.svg",
+      "source": "https://github.com/devicons/devicon/blob/master/icons/elasticsearch/elasticsearch-original.svg",
+      "treatment": "Original brand artwork"
+    },
+    {
+      "technology": "Logstash",
+      "path": "public/logos/stack-logstash.svg",
+      "source": "https://github.com/devicons/devicon/blob/master/icons/logstash/logstash-original.svg",
+      "treatment": "Original brand artwork"
+    },
+    {
+      "technology": "Kibana",
+      "path": "public/logos/stack-kibana.svg",
+      "source": "https://github.com/devicons/devicon/blob/master/icons/kibana/kibana-original.svg",
+      "treatment": "Original brand artwork"
+    },
+    {
+      "technology": "Terraform",
+      "path": "public/logos/stack-terraform.svg",
+      "source": "https://github.com/devicons/devicon/blob/master/icons/terraform/terraform-original.svg",
+      "treatment": "Original brand artwork"
+    },
+    {
+      "technology": "Ansible",
+      "path": "public/logos/stack-ansible.svg",
+      "source": "https://www.ansible.com/logos",
+      "treatment": "Standard monochrome light variant for the dark exhibit"
+    },
+    {
+      "technology": "Git",
+      "path": "public/logos/stack-git.svg",
+      "source": "https://github.com/devicons/devicon/blob/master/icons/git/git-original.svg",
+      "treatment": "Original brand artwork"
+    },
+    {
+      "technology": "GitHub Actions",
+      "path": "public/logos/stack-githubactions.svg",
+      "source": "https://github.com/devicons/devicon/blob/master/icons/githubactions/githubactions-original.svg",
+      "treatment": "Original brand artwork"
+    },
+    {
+      "technology": "Jenkins",
+      "path": "public/logos/stack-jenkins.svg",
+      "source": "https://github.com/devicons/devicon/blob/master/icons/jenkins/jenkins-original.svg",
+      "treatment": "Original brand artwork"
+    },
+    {
+      "technology": "GitLab CI/CD",
+      "path": "public/logos/stack-gitlab.svg",
+      "source": "https://github.com/devicons/devicon/blob/master/icons/gitlab/gitlab-original.svg",
+      "treatment": "Original brand artwork"
+    },
+    {
+      "technology": "Argo CD",
+      "path": "public/logos/stack-argocd.svg",
+      "source": "https://github.com/devicons/devicon/blob/master/icons/argocd/argocd-original.svg",
+      "treatment": "Original brand artwork"
+    },
+    {
+      "technology": "Helm",
+      "path": "public/logos/stack-helm.svg",
+      "source": "https://github.com/devicons/devicon/blob/master/icons/helm/helm-original.svg",
+      "treatment": "Original brand artwork"
+    },
+    {
+      "technology": "Nginx",
+      "path": "public/logos/nginx.svg",
+      "source": "See docs/laboratory-logo-sources.json",
+      "treatment": "Original brand artwork"
+    },
+    {
+      "technology": "HAProxy",
+      "path": "public/logos/haproxy.svg",
+      "source": "See docs/laboratory-logo-sources.json",
+      "treatment": "Original brand artwork"
+    },
+    {
+      "technology": "Technitium DNS",
+      "path": "public/logos/technitium.png",
+      "source": "See docs/laboratory-logo-sources.json",
+      "treatment": "Original brand artwork"
+    },
+    {
+      "technology": "Cloudflare",
+      "path": "public/logos/stack-cloudflare.svg",
+      "source": "https://github.com/devicons/devicon/blob/master/icons/cloudflare/cloudflare-original.svg",
+      "treatment": "Original brand artwork"
+    },
+    {
+      "technology": "WireGuard",
+      "path": "public/logos/stack-wireguard.svg",
+      "source": "https://github.com/devicons/devicon/blob/master/icons/wireguard/wireguard-original.svg",
+      "treatment": "Original brand artwork"
+    },
+    {
+      "technology": "OpenVPN",
+      "path": "public/logos/stack-openvpn.svg",
+      "source": "https://openvpn.net",
+      "treatment": "Brand-colour Simple Icons vector"
+    },
+    {
+      "technology": "Traefik",
+      "path": "public/logos/stack-traefik.svg",
+      "source": "https://traefik.io/traefik",
+      "treatment": "Brand-colour Simple Icons vector"
+    },
+    {
+      "technology": "MetalLB",
+      "path": "public/logos/metallb.svg",
+      "source": "See docs/laboratory-logo-sources.json",
+      "treatment": "Original brand artwork"
+    },
+    {
+      "technology": "PostgreSQL",
+      "path": "public/logos/postgresql.svg",
+      "source": "See docs/laboratory-logo-sources.json",
+      "treatment": "Original brand artwork"
+    },
+    {
+      "technology": "MySQL",
+      "path": "public/logos/stack-mysql.svg",
+      "source": "https://github.com/devicons/devicon/blob/master/icons/mysql/mysql-original.svg",
+      "treatment": "Original brand artwork"
+    },
+    {
+      "technology": "MongoDB",
+      "path": "public/logos/stack-mongodb.svg",
+      "source": "https://github.com/devicons/devicon/blob/master/icons/mongodb/mongodb-original.svg",
+      "treatment": "Original brand artwork"
+    },
+    {
+      "technology": "Redis",
+      "path": "public/logos/stack-redis.svg",
+      "source": "https://github.com/devicons/devicon/blob/master/icons/redis/redis-original.svg",
+      "treatment": "Original brand artwork"
+    },
+    {
+      "technology": "MinIO",
+      "path": "public/logos/stack-minio.svg",
+      "source": "https://min.io",
+      "treatment": "Brand-colour Simple Icons vector"
+    },
+    {
+      "technology": "SQLite",
+      "path": "public/logos/stack-sqlite.svg",
+      "source": "https://github.com/devicons/devicon/blob/master/icons/sqlite/sqlite-original.svg",
+      "treatment": "Original brand artwork"
+    },
+    {
+      "technology": "Ceph",
+      "path": "public/logos/stack-ceph.svg",
+      "source": "https://github.com/devicons/devicon/blob/master/icons/ceph/ceph-original.svg",
+      "treatment": "Original brand artwork"
+    },
+    {
+      "technology": "ZFS",
+      "path": "public/logos/stack-zfs.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:OpenZFS_logo.svg",
+      "treatment": "Brand-colour Simple Icons vector"
+    },
+    {
+      "technology": "TimescaleDB",
+      "path": "public/logos/timescale.svg",
+      "source": "See docs/laboratory-logo-sources.json",
+      "treatment": "Original brand artwork"
+    },
+    {
+      "technology": "ClickHouse",
+      "path": "public/logos/clickhouse.svg",
+      "source": "See docs/laboratory-logo-sources.json",
+      "treatment": "Original brand artwork"
+    },
+    {
+      "technology": "Ethereum",
+      "path": "public/logos/ethereum.png",
+      "source": "See docs/laboratory-logo-sources.json",
+      "treatment": "Original brand artwork"
+    },
+    {
+      "technology": "Solana",
+      "path": "public/logos/solana.svg",
+      "source": "See docs/laboratory-logo-sources.json",
+      "treatment": "Original brand artwork"
+    },
+    {
+      "technology": "Hardhat",
+      "path": "public/logos/stack-hardhat.svg",
+      "source": "https://github.com/devicons/devicon/blob/master/icons/hardhat/hardhat-original.svg",
+      "treatment": "Original brand artwork"
+    },
+    {
+      "technology": "OpenZeppelin",
+      "path": "public/logos/stack-openzeppelin.svg",
+      "source": "https://openzeppelin.com",
+      "treatment": "Brand-colour Simple Icons vector"
+    },
+    {
+      "technology": "ethers.js",
+      "path": "public/logos/stack-ethers.svg",
+      "source": "https://docs.ethers.org/v6",
+      "treatment": "Brand-colour Simple Icons vector"
+    },
+    {
+      "technology": "Kali Linux",
+      "path": "public/logos/stack-kalilinux.svg",
+      "source": "https://github.com/devicons/devicon/blob/master/icons/kalilinux/kalilinux-original.svg",
+      "treatment": "Original brand artwork"
+    },
+    {
+      "technology": "Burp Suite",
+      "path": "public/logos/stack-burpsuite.svg",
+      "source": "https://github.com/devicons/devicon/blob/master/icons/burpsuite/burpsuite-original.svg",
+      "treatment": "Original brand artwork"
+    },
+    {
+      "technology": "Wireshark",
+      "path": "public/logos/stack-wireshark.svg",
+      "source": "https://gitlab.com/wanduow/wireshark/-/blob/cd5539b0f76975474869984a9d2f0fce29d5c21e/image/wsicon.svg",
+      "treatment": "Brand-colour Simple Icons vector"
+    },
+    {
+      "technology": "Metasploit",
+      "path": "public/logos/stack-metasploit.svg",
+      "source": "https://github.com/rapid7/metasploit-framework/blob/f8bd7dfd834354c9a2e2c03e1d9f5d53f8881954/docs/assets/images/favicon.png",
+      "treatment": "Brand-colour Simple Icons vector"
+    },
+    {
+      "technology": "OWASP ZAP",
+      "path": "public/logos/stack-zap.svg",
+      "source": "https://www.zaproxy.org",
+      "treatment": "Brand-colour Simple Icons vector"
+    },
+    {
+      "technology": "Trivy",
+      "path": "public/logos/stack-trivy.svg",
+      "source": "https://www.aquasec.com/brand",
+      "treatment": "Brand-colour Simple Icons vector"
+    },
+    {
+      "technology": "HashiCorp Vault",
+      "path": "public/logos/stack-vault.svg",
+      "source": "https://github.com/devicons/devicon/blob/master/icons/vault/vault-original.svg",
+      "treatment": "Original brand artwork"
+    },
+    {
+      "technology": "Keycloak",
+      "path": "public/logos/stack-keycloak.svg",
+      "source": "https://github.com/keycloak/keycloak-misc/blob/dee033f2d6d6b5c3a6ce8eb84e285f7e5626dbf6/logo/icon-black.svg",
+      "treatment": "Brand-colour Simple Icons vector"
+    },
+    {
+      "technology": "VS Code",
+      "path": "public/logos/stack-vscode.svg",
+      "source": "https://github.com/devicons/devicon/blob/master/icons/vscode/vscode-original.svg",
+      "treatment": "Original brand artwork"
+    },
+    {
+      "technology": "GitHub",
+      "path": "public/logos/stack-github.svg",
+      "source": "https://github.com/logos",
+      "treatment": "Standard monochrome light variant for the dark exhibit"
+    },
+    {
+      "technology": "Node.js",
+      "path": "public/logos/stack-nodejs.svg",
+      "source": "https://github.com/devicons/devicon/blob/master/icons/nodejs/nodejs-original.svg",
+      "treatment": "Original brand artwork"
+    },
+    {
+      "technology": "React",
+      "path": "public/logos/stack-react.svg",
+      "source": "https://github.com/devicons/devicon/blob/master/icons/react/react-original.svg",
+      "treatment": "Original brand artwork"
+    },
+    {
+      "technology": "Next.js",
+      "path": "public/logos/stack-nextjs.svg",
+      "source": "https://vercel.com/design/brands#next-js",
+      "treatment": "Standard monochrome light variant for the dark exhibit"
+    },
+    {
+      "technology": "FastAPI",
+      "path": "public/logos/stack-fastapi.svg",
+      "source": "https://github.com/devicons/devicon/blob/master/icons/fastapi/fastapi-original.svg",
+      "treatment": "Original brand artwork"
+    },
+    {
+      "technology": "Flask",
+      "path": "public/logos/stack-flask.svg",
+      "source": "https://github.com/pallets/flask/blob/85c5d93cbd049c4bd0679c36fd1ddcae8c37b642/docs/_static/flask-icon.svg",
+      "treatment": "Standard monochrome light variant for the dark exhibit"
+    },
+    {
+      "technology": "Vite",
+      "path": "public/logos/stack-vite.svg",
+      "source": "https://github.com/devicons/devicon/blob/master/icons/vite/vite-original.svg",
+      "treatment": "Original brand artwork"
+    },
+    {
+      "technology": "Postman",
+      "path": "public/logos/stack-postman.svg",
+      "source": "https://github.com/devicons/devicon/blob/master/icons/postman/postman-original.svg",
+      "treatment": "Original brand artwork"
+    },
+    {
+      "technology": "Linux",
+      "path": "public/logos/linux.svg",
+      "source": "See docs/laboratory-logo-sources.json",
+      "treatment": "Original brand artwork"
+    },
+    {
+      "technology": "Ubuntu",
+      "path": "public/logos/ubuntu.svg",
+      "source": "See docs/laboratory-logo-sources.json",
+      "treatment": "Original brand artwork"
+    },
+    {
+      "technology": "Red Hat Enterprise Linux",
+      "path": "public/logos/stack-redhat.svg",
+      "source": "https://github.com/devicons/devicon/blob/master/icons/redhat/redhat-original.svg",
+      "treatment": "Original brand artwork"
+    },
+    {
+      "technology": "Debian",
+      "path": "public/logos/stack-debian.svg",
+      "source": "https://github.com/devicons/devicon/blob/master/icons/debian/debian-original.svg",
+      "treatment": "Original brand artwork"
+    },
+    {
+      "technology": "macOS",
+      "path": "public/logos/stack-macos.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:MacOS_wordmark_(2017).svg",
+      "treatment": "Standard monochrome light variant for the dark exhibit"
+    },
+    {
+      "technology": "Windows",
+      "path": "public/logos/stack-windows.svg",
+      "source": "https://github.com/devicons/devicon/blob/master/icons/windows11/windows11-original.svg",
+      "treatment": "Original brand artwork"
+    },
+    {
+      "technology": "Talos Linux",
+      "path": "public/logos/talos.svg",
+      "source": "See docs/laboratory-logo-sources.json",
+      "treatment": "Original brand artwork"
+    },
+    {
+      "technology": "Raspberry Pi",
+      "path": "public/logos/stack-raspberrypi.svg",
+      "source": "https://github.com/devicons/devicon/blob/master/icons/raspberrypi/raspberrypi-original.svg",
+      "treatment": "Original brand artwork"
+    },
+    {
+      "technology": "Arduino",
+      "path": "public/logos/stack-arduino.svg",
+      "source": "https://github.com/devicons/devicon/blob/master/icons/arduino/arduino-original.svg",
+      "treatment": "Original brand artwork"
+    },
+    {
+      "technology": "ESP32",
+      "path": "public/logos/stack-esp32.svg",
+      "source": "https://www.espressif.com",
+      "treatment": "Brand-colour Simple Icons vector"
+    },
+    {
+      "technology": "ROS 2",
+      "path": "public/logos/stack-ros.svg",
+      "source": "https://github.com/devicons/devicon/blob/master/icons/ros/ros-original.svg",
+      "treatment": "Original brand artwork"
+    },
+    {
+      "technology": "FreeCAD",
+      "path": "public/logos/stack-freecad.svg",
+      "source": "https://fpa.freecad.org/handbook/process/logo.html",
+      "treatment": "Brand-colour Simple Icons vector"
+    },
+    {
+      "technology": "Blender",
+      "path": "public/logos/stack-blender.svg",
+      "source": "https://github.com/devicons/devicon/blob/master/icons/blender/blender-original.svg",
+      "treatment": "Original brand artwork"
+    },
+    {
+      "technology": "Bambu Lab",
+      "path": "public/logos/stack-bambulab.svg",
+      "source": "https://bambulab.com",
+      "treatment": "Brand-colour Simple Icons vector"
+    },
+    {
+      "technology": "DeepSpeed",
+      "path": "public/logos/stack-deepspeed.svg",
+      "source": "https://raw.githubusercontent.com/pytorch-fdn/artwork/main/projects/DeepSpeed/icon/deepspeed_icon_color.svg",
+      "treatment": "Original brand artwork; ICO decoded to PNG where needed"
+    },
+    {
+      "technology": "PEFT",
+      "path": "public/logos/stack-huggingface.svg",
+      "source": "https://github.com/huggingface/peft",
+      "treatment": "Shared official Hugging Face organization mark; shown once per category, with combined alternative text"
+    },
+    {
+      "technology": "Transformers",
+      "path": "public/logos/stack-huggingface.svg",
+      "source": "https://github.com/huggingface/transformers",
+      "treatment": "Shared official Hugging Face organization mark; shown once per category, with combined alternative text"
+    },
+    {
+      "technology": "bitsandbytes",
+      "path": "public/logos/stack-bitsandbytes.png",
+      "source": "https://avatars.githubusercontent.com/u/175231607?s=200&v=4",
+      "treatment": "Original brand artwork; ICO decoded to PNG where needed"
+    },
+    {
+      "technology": "Woodpecker CI",
+      "path": "public/logos/stack-woodpecker.svg",
+      "source": "https://woodpecker-ci.org/img/logo.svg",
+      "treatment": "Original brand artwork; ICO decoded to PNG where needed"
+    },
+    {
+      "technology": "MetaMask",
+      "path": "public/logos/stack-metamask.svg",
+      "source": "https://github.com/gilbarbara/logos/blob/main/logos/metamask-icon.svg",
+      "treatment": "Original brand artwork; ICO decoded to PNG where needed"
+    },
+    {
+      "technology": "Phantom",
+      "path": "public/logos/stack-phantom.svg",
+      "source": "https://phantom.com/_web_platform_assets/favicon.svg",
+      "treatment": "Original brand artwork; ICO decoded to PNG where needed"
+    },
+    {
+      "technology": "Foundry",
+      "path": "public/logos/stack-foundry.png",
+      "source": "https://getfoundry.sh/foundry-logo.png",
+      "treatment": "Original brand artwork; ICO decoded to PNG where needed"
+    },
+    {
+      "technology": "Nmap",
+      "path": "public/logos/stack-nmap.png",
+      "source": "https://nmap.org/images/nmap-logo-256x256.png",
+      "treatment": "Original brand artwork; ICO decoded to PNG where needed"
+    },
+    {
+      "technology": "Wazuh",
+      "path": "public/logos/stack-wazuh.png",
+      "source": "https://wazuh.com/wp-content/themes/wazuh-v3/assets/images/favicon.ico",
+      "treatment": "Original brand artwork; ICO decoded to PNG where needed"
+    },
+    {
+      "technology": "Semgrep",
+      "path": "public/logos/stack-semgrep.png",
+      "source": "https://semgrep.dev/favicon.ico",
+      "treatment": "Original brand artwork; ICO decoded to PNG where needed"
+    }
+  ]
+}

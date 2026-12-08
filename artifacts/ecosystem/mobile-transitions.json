@@ -1,0 +1,29 @@
+[
+  {
+    "browser": "firefox",
+    "focusedHeight": 812,
+    "overviewHeight": 412,
+    "retraction": "focus retained until energy returns",
+    "switch": "outgoing fan fades before incoming fan",
+    "orientation": "active security state retained",
+    "errors": []
+  },
+  {
+    "browser": "webkit",
+    "focusedHeight": 812,
+    "overviewHeight": 412,
+    "retraction": "focus retained until energy returns",
+    "switch": "outgoing fan fades before incoming fan",
+    "orientation": "active security state retained",
+    "errors": []
+  },
+  {
+    "browser": "chromium",
+    "focusedHeight": 812,
+    "overviewHeight": 412,
+    "retraction": "focus retained until energy returns",
+    "switch": "outgoing fan fades before incoming fan",
+    "orientation": "active security state retained",
+    "errors": []
+  }
+]

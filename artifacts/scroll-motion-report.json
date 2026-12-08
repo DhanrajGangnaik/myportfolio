@@ -1,0 +1,38 @@
+[
+  {
+    "browser": "chromium",
+    "entrances": "passed",
+    "stagger": "passed",
+    "replay": "once",
+    "progress": "passed",
+    "parallax": "passed",
+    "reducedMotion": "passed",
+    "responsive": "320–1440 passed",
+    "noJavaScript": "visible",
+    "errors": []
+  },
+  {
+    "browser": "firefox",
+    "entrances": "passed",
+    "stagger": "passed",
+    "replay": "once",
+    "progress": "passed",
+    "parallax": "passed",
+    "reducedMotion": "passed",
+    "responsive": "320–1440 passed",
+    "noJavaScript": "visible",
+    "errors": []
+  },
+  {
+    "browser": "webkit",
+    "entrances": "passed",
+    "stagger": "passed",
+    "replay": "once",
+    "progress": "passed",
+    "parallax": "passed",
+    "reducedMotion": "passed",
+    "responsive": "320–1440 passed",
+    "noJavaScript": "visible",
+    "errors": []
+  }
+]

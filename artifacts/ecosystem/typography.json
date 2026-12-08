@@ -1,0 +1,74 @@
+[
+  {
+    "browser": "chromium",
+    "width": 320,
+    "labels": 10,
+    "glyphs": "all inside their annular segment"
+  },
+  {
+    "browser": "chromium",
+    "width": 390,
+    "labels": 10,
+    "glyphs": "all inside their annular segment"
+  },
+  {
+    "browser": "chromium",
+    "width": 768,
+    "labels": 10,
+    "glyphs": "all inside their annular segment"
+  },
+  {
+    "browser": "chromium",
+    "width": 1440,
+    "labels": 10,
+    "glyphs": "all inside their annular segment"
+  },
+  {
+    "browser": "firefox",
+    "width": 320,
+    "labels": 10,
+    "glyphs": "all inside their annular segment"
+  },
+  {
+    "browser": "firefox",
+    "width": 390,
+    "labels": 10,
+    "glyphs": "all inside their annular segment"
+  },
+  {
+    "browser": "firefox",
+    "width": 768,
+    "labels": 10,
+    "glyphs": "all inside their annular segment"
+  },
+  {
+    "browser": "firefox",
+    "width": 1440,
+    "labels": 10,
+    "glyphs": "all inside their annular segment"
+  },
+  {
+    "browser": "webkit",
+    "width": 320,
+    "labels": 10,
+    "glyphs": "all inside their annular segment"
+  },
+  {
+    "browser": "webkit",
+    "width": 390,
+    "labels": 10,
+    "glyphs": "all inside their annular segment"
+  },
+  {
+    "browser": "webkit",
+    "width": 768,
+    "labels": 10,
+    "glyphs": "all inside their annular segment"
+  },
+  {
+    "browser": "webkit",
+    "width": 1440,
+    "labels": 10,
+    "glyphs": "all inside their annular segment"
+  }
+]
