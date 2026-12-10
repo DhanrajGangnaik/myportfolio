@@ -284,25 +284,13 @@ async function geometry(page) {
       path: `artifacts/ecosystem/${name}-technology-hover.png`,
       style: hideFixed,
     });
-    await root
-      .getByRole("button", { name: "Pause ecosystem animation", exact: true })
-      .click();
-    await page.waitForTimeout(80);
-    const paused = await canvas.evaluate((c) => c.toDataURL());
+    assert.equal(await root.getByRole("button", { name: /pause|resume/i }).count(), 0);
+    const firstFrame = await canvas.evaluate((c) => c.toDataURL());
     await page.waitForTimeout(220);
-    assert.equal(
-      await canvas.evaluate((c) => c.toDataURL()),
-      paused,
-      "pause did not freeze field",
-    );
-    await root
-      .getByRole("button", { name: "Resume ecosystem animation", exact: true })
-      .click();
-    await page.waitForTimeout(120);
     assert.notEqual(
       await canvas.evaluate((c) => c.toDataURL()),
-      paused,
-      "resume failed",
+      firstFrame,
+      "the visible ecosystem stopped animating",
     );
     // Rapid native keyboard activation interrupts both incoming and outgoing flow.
     for (const domain of registry.categories.slice(0, 8)) {

@@ -6,7 +6,7 @@
       "navLabel": "Programming",
       "icon": "Code2",
       "description": "Languages used in this portfolio and its supporting code, alongside languages being studied and explored.",
-      "color": "#00CDE8"
+      "color": "#ED6213"
     },
     {
       "id": "ai",
@@ -14,7 +14,7 @@
       "navLabel": "AI / ML",
       "icon": "BrainCircuit",
       "description": "Exploring model serving, training tools, efficient adaptation and the infrastructure behind AI workloads.",
-      "color": "#A65AF4"
+      "color": "#BF9DCB"
     },
     {
       "id": "compute",
@@ -22,7 +22,7 @@
       "navLabel": "Compute",
       "icon": "Cloud",
       "description": "Self-hosted platforms and container orchestration from existing projects, plus cloud platforms under exploration.",
-      "color": "#FF7927"
+      "color": "#F7BA99"
     },
     {
       "id": "observability",
@@ -30,7 +30,7 @@
       "navLabel": "Observability",
       "icon": "Activity",
       "description": "Documented monitoring with Prometheus and Grafana, with additional telemetry and search tools under exploration.",
-      "color": "#25CA95"
+      "color": "#DB929B"
     },
     {
       "id": "devops",
@@ -38,7 +38,7 @@
       "navLabel": "DevOps",
       "icon": "Workflow",
       "description": "Infrastructure automation, source control and delivery tooling across existing work, current development and further study.",
-      "color": "#397BFF"
+      "color": "#A58BBF"
     },
     {
       "id": "networking",
@@ -46,7 +46,7 @@
       "navLabel": "Networking",
       "icon": "Network",
       "description": "Reverse proxies, name resolution and service networking, with further exploration of secure connectivity and edge services.",
-      "color": "#FF426C"
+      "color": "#E9361B"
     },
     {
       "id": "storage",
@@ -54,7 +54,7 @@
       "navLabel": "Databases",
       "icon": "Database",
       "description": "Existing data-platform technologies alongside additional databases and storage systems being explored.",
-      "color": "#F4D448"
+      "color": "#E9A578"
     },
     {
       "id": "web3",
@@ -62,7 +62,7 @@
       "navLabel": "Web3",
       "icon": "Blocks",
       "description": "An exploration of decentralized systems, smart contracts, wallets and Web3 development tools.",
-      "color": "#9860EF"
+      "color": "#C6A5BA"
     },
     {
       "id": "security",
@@ -70,7 +70,7 @@
       "navLabel": "Security",
       "icon": "ShieldCheck",
       "description": "Tools for ongoing study in security testing, network investigation, defensive engineering and secrets management.",
-      "color": "#E849A6"
+      "color": "#C688AC"
     },
     {
       "id": "systems",
@@ -78,7 +78,7 @@
       "navLabel": "Operating Systems",
       "icon": "Monitor",
       "description": "Linux environments from documented infrastructure, confirmed Ubuntu lab use and additional operating-system exploration.",
-      "color": "#E7E7E7"
+      "color": "#F1E6E9"
     }
   ],
   "technologies": [
@@ -583,7 +583,7 @@
       "category": "security",
       "status": "exploration",
       "evidence": "Explicitly requested for the engineering ecosystem; practical experience is not verified in repository content.",
-      "logo": null,
+      "logo": "/logos/eco-hydra.svg",
       "alt": "Hydra — exploration"
     },
     {
@@ -592,7 +592,7 @@
       "category": "security",
       "status": "exploration",
       "evidence": "Explicitly requested for the engineering ecosystem; practical experience is not verified in repository content.",
-      "logo": null,
+      "logo": "/logos/eco-theharvester.svg",
       "alt": "The Harvester — exploration"
     },
     {

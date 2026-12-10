@@ -1,0 +1,17 @@
+{
+  "public/artwork/dg-monogram.webp": "2cca62e3b717350810e4018619f1897c202ad4e649e66b031ffecff21c81d21d",
+  "public/artwork/hero-original-poster.jpg": "1c67eeb88875e3ccfbf34044eb6f467f10b7f5092f8a83d8974dc52f02fe7365",
+  "public/artwork/hero-original-mobile.mp4": "bf6b302154ecfc0092e2331166ec510fcbc2c31d26c5e33fa9308dc33c8e2512",
+  "public/artwork/hero-original.mp4": "8f6d07772b07a759d3f047404e6eb1b8706cf3000e31e89e3e4c666419e19d0d",
+  "src/components/estate/ecosystem/ecosystem-renderer.ts": "83434ac9da89a1af033eedf1d4e3bcea11c2a2d4f33ba929ebf458f710be0298",
+  "src/components/estate/ecosystem/energy-propagation-controller.ts": "c3432b39ff941d425db8be5c1a30062d52606869ae26c0d798fd36c9d76d02c0",
+  "src/components/estate/ecosystem/engineering-ecosystem.tsx": "acbea62a3f30f0f0c5bdf25bce4b6f355ef8e2cf1452bfcede08a6efa789a21b",
+  "src/components/estate/ecosystem/core-formation-generator.ts": "d48adb1fdf12ccb3a49cf7521a761a18c8f473717b7e29abc13f641d8bc5d8ea",
+  "src/components/estate/ecosystem/radial-layout-engine.ts": "bc36d860270ee565beb070abbb9ba042b42cce4559e998b4f97e4e94b9c0e17a",
+  "src/components/estate/ecosystem/ecosystem-data.ts": "a4224b359d5c279885e8ab452892c6c5ade588d0c4097306c5bc7137c6d18a81",
+  "src/components/estate/ecosystem/particle-core.ts": "ddef1c09afd1c6d3d27b71a14d4ab06d8877161719d66d9848ddb44f15f3947c",
+  "src/components/estate/animated-monogram.tsx": "0ff5caba76e0559a721b9fba0f466eb83814609b8131357d93ab1094e5324bab",
+  "src/components/estate/animated-monogram.module.css": "a7acaadff480b7d6bd8f92c4611918515e17b4387244f63f978b6d5a765f574b",
+  "src/components/estate/hero-artwork.tsx": "162a5d939980d83c143c47922b6135b0cfb98d73960a68e763a0e3d2acf63cd9",
+  "src/components/estate/hero-media.ts": "d3ef9d4c9bb626b150e4ab51ee93cc1d9b293fd030b93ab8ad20dcb3c9b8a320"
+}

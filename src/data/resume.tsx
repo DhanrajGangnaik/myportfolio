@@ -115,7 +115,8 @@ export const DATA = {
         },
       ],
 
-      image: "/projects/data-platform.png",
+      image: "/projects/data-platform-diorama.webp",
+      imageAlt: "PostgreSQL and its replica alongside Prometheus, Grafana dashboards, and the analytics services.",
       video: "",
     },
 
@@ -143,7 +144,8 @@ export const DATA = {
         },
       ],
 
-      image: "/projects/k8s-ha.png",
+      image: "/projects/k8s-ha-diorama.webp",
+      imageAlt: "A glass Kubernetes emblem above three control-plane towers wired to six worker nodes.",
       video: "",
     },
 
@@ -172,7 +174,8 @@ export const DATA = {
         },
       ],
 
-      image: "/projects/hybrid-k8s.png",
+      image: "/projects/hybrid-k8s-diorama.webp",
+      imageAlt: "A health check and traffic router between the local cluster in an alert state and the healthy cloud standby.",
       video: "",
     },
   ],

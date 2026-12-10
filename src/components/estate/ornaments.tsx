@@ -1,43 +1,26 @@
 import { useId, type ReactNode } from "react";
-import { HeroArtwork } from "./hero-artwork";
+import { AnimatedMonogram } from "./animated-monogram";
+export { Orrery } from "./solar-system";
 
 export function Seal({ small = false }: { small?: boolean }) {
   return (
-    <svg
-      className={small ? "seal seal-small" : "seal"}
-      viewBox="0 0 100 100"
-      aria-hidden="true"
-    >
-      <path
-        d="M5 5h90v90H5zM15 15h30l12 12v46L45 85H15zM27 28v44h12l6-6V34zM62 15h23v13H66v44h7V55h-5V43h17v42H60L50 75"
-        fillRule="evenodd"
-      />
-      <path
-        d="M0 50h100M50 0v100"
-        fill="none"
-        stroke="currentColor"
-        opacity=".25"
-      />
-    </svg>
+    <span className={small ? "seal seal-small" : "seal"}>
+      <AnimatedMonogram />
+    </span>
   );
 }
 export function SectionHeading({
-  number,
   label,
   title,
   children,
 }: {
-  number: string;
   label: string;
   title: string;
   children?: ReactNode;
 }) {
   return (
     <header className="section-heading">
-      <div className="eyebrow">
-        <span>{number}</span>
-        {label}
-      </div>
+      <div className="eyebrow">{label}</div>
       <h2>{title}</h2>
       {children && <p>{children}</p>}
     </header>
@@ -168,9 +151,4 @@ export function Engraving({ kind = 0 }: { kind?: number }) {
       </g>
     </svg>
   );
-}
-
-// Preserve the homepage component interface while replacing the old procedural mesh.
-export function Orrery() {
-  return <HeroArtwork />;
 }

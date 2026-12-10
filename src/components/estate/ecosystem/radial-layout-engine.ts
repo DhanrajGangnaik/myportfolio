@@ -109,7 +109,7 @@ function makeSectors(
   thickness: number,
   mobile: boolean,
 ): Sector[] {
-  const gap = (mobile ? 3.6 : 7) / radius;
+  const gap = mobile ? 3.6 / radius : Math.PI / 120;
   const required = domains.map(
     (d) => Math.max(44, metrics.labels[d.id] + (mobile ? 12 : 18)) / radius,
   );
@@ -168,8 +168,8 @@ function leafBase(
     radius: 0,
     width,
     height,
-    reserveWidth: width * 1.13 + 18,
-    reserveHeight: height * 1.13 + 18,
+    reserveWidth: width * 1.12 + (mobile ? 18 : 6),
+    reserveHeight: height * 1.12 + (mobile ? 18 : 6),
     phase: random() * TAU,
     amplitude,
     speed: 0.28 + random() * 0.38,
@@ -192,23 +192,20 @@ export function DesktopRadialLayout(
   domains: Domain[],
   metrics: Metrics,
 ): RadialLayout {
-  const height = Math.min(width, 1320);
-  const cx = width / 2,
-    cy = height / 2;
-  const thickness = width < 950 ? 36 : 42;
-  const needed =
-    (domains.reduce(
-      (sum, d) => sum + Math.max(44, metrics.labels[d.id] + 18),
-      0,
-    ) +
-      domains.length * 7) /
-    TAU;
-  const radius = Math.max(needed * 1.04, Math.min(width, height) * 0.174);
-  const sectors = makeSectors(domains, metrics, radius, thickness, false);
-  let iconSize = width < 950 ? 24 : width < 1200 ? 30 : 34;
+  // One square envelope; never independently scale the horizontal axis.
+  const height = Math.min(width, 880);
+  const cx = width / 2, cy = height / 2;
+  const radius = height * 0.32;
+  const thickness = Math.min(radius * 0.21, 44);
+  const labelScale = radius / 180;
+  const scaledMetrics = { ...metrics,
+    labels: Object.fromEntries(Object.entries(metrics.labels).map(([id, size]) => [id, size * labelScale])),
+  };
+  const sectors = makeSectors(domains, scaledMetrics, radius, thickness, false);
+  let iconSize = height * 0.05;
   let leaves: Leaf[] = [],
     failures: string[] = [];
-  for (; iconSize >= 16; iconSize -= 2) {
+  for (; iconSize >= height * 0.027; iconSize -= 1) {
     leaves = [];
     failures = [];
     for (const domain of [...domains].sort(
@@ -221,7 +218,8 @@ export function DesktopRadialLayout(
         const leaf = leafBase(technology, domain.id, iconSize, metrics, false);
         const random = seededRandom(`${domain.id}:${technology.id}:placement`);
         const diagonal = Math.hypot(leaf.reserveWidth, leaf.reserveHeight) / 2;
-        const minR = radius + thickness / 2 + diagonal + 9;
+        // The selected sector opens, so its icons can occupy that angle of the ring.
+        const minR = radius * 0.88 + diagonal;
         let best = -Infinity,
           bx = 0,
           by = 0,
@@ -230,16 +228,16 @@ export function DesktopRadialLayout(
         for (let attempt = 0; attempt < 1400; attempt++) {
           const a = lerp(sector.start, sector.end, random());
           const maxR = Math.min(
-            (width / 2 - diagonal - 9) / Math.max(0.001, Math.abs(Math.cos(a))),
-            (height / 2 - diagonal - 9) /
-              Math.max(0.001, Math.abs(Math.sin(a))),
+            (cx - leaf.reserveWidth / 2 - 10) / Math.abs(Math.cos(a)),
+            (cy - leaf.reserveHeight / 2 - 10) / Math.abs(Math.sin(a)),
+            height * 0.55,
           );
           const r = lerp(minR, maxR, random());
           leaf.x = cx + Math.cos(a) * r;
           leaf.y = cy + Math.sin(a) * r;
           if (
             !withinSector(leaf, sector, cx, cy) ||
-            leaves.some((other) => boxesOverlap(leaf, other, 3))
+            leaves.some((other) => boxesOverlap(leaf, other, 1))
           )
             continue;
           let score = Infinity;
@@ -248,7 +246,7 @@ export function DesktopRadialLayout(
             if (distance < score) score = distance;
           }
           // Bounded random depth is kept even when the most open location wins.
-          score = Math.min(score, 80) + random() * 12;
+          score = Math.min(score, 48) + random() * 4;
           if (score > best) {
             best = score;
             bx = leaf.x;
@@ -275,13 +273,13 @@ export function DesktopRadialLayout(
     cy,
     radius,
     thickness,
-    coreRadius: radius * 0.66,
+    coreRadius: radius * 0.50,
     mobile: false,
     focused: null,
     sectors,
     leaves,
     iconSize,
-    fontSize: metrics.fontSize,
+    fontSize: metrics.fontSize * labelScale,
     failures,
   };
 }
@@ -374,6 +372,8 @@ export function FocusedMobileLayout(
     selected.technologies.forEach((technology, index) => {
       const leaf = leafBase(technology, active, 34, metrics, false),
         random = seededRandom(technology.id + ":focused");
+      leaf.reserveWidth = Math.max(leaf.reserveWidth, metrics.names[technology.id] + 10);
+      leaf.reserveHeight = 70;
       leaf.amplitude = 1.5;
       leaf.compact = false;
       const side = index % 2 ? -1 : 1;

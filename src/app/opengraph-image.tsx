@@ -14,8 +14,8 @@ export default async function Image() {
         display: "flex",
         width: "100%",
         height: "100%",
-        background: "#151618",
-        color: "#FAFAFA",
+        background: "#02040C",
+        color: "#FFF8F4",
         padding: 50,
         position: "relative",
         flexDirection: "column",
@@ -27,7 +27,7 @@ export default async function Image() {
           display: "flex",
           fontSize: 16,
           letterSpacing: 4,
-          borderBottom: "1px solid #303136",
+          borderBottom: "1px solid #4A3168",
           paddingBottom: 20,
         }}
       >
@@ -42,9 +42,9 @@ export default async function Image() {
           width: 360,
           height: 360,
           borderRadius: "50%",
-          border: "1px solid #303136",
+          border: "1px solid #4A3168",
           background:
-            "linear-gradient(135deg,#00D9FF,#7900CF 40%,#E6009D 65%,#FF7618)",
+            "linear-gradient(135deg,#ED6213,#E9361B 27%,#4C1021 52%,#5E2253 76%,#4A3168)",
           transform: "rotate(-28deg)",
         }}
       >
@@ -57,7 +57,7 @@ export default async function Image() {
             width: 194,
             height: 194,
             borderRadius: "50%",
-            background: "#151618",
+            background: "#02040C",
           }}
         />
       </div>
@@ -80,9 +80,9 @@ export default async function Image() {
           display: "flex",
           justifyContent: "space-between",
           fontSize: 17,
-          borderTop: "1px solid #303136",
+          borderTop: "1px solid #4A3168",
           paddingTop: 20,
-          color: "#A1A1AA",
+          color: "#CDBFC6",
         }}
       >
         <span>ENGINEER. BUILDER. EXPLORER.</span>

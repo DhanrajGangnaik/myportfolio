@@ -1,0 +1,31 @@
+.mark {
+  position: relative;
+  display: block;
+  height: 104px;
+  aspect-ratio: 735 / 807;
+}
+
+.mark img {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.mark canvas {
+  position: absolute;
+  inset: 0 auto 0 -12%;
+  width: 124%;
+  max-width: none;
+  height: 100%;
+  pointer-events: none;
+  visibility: hidden;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .mark canvas[data-active] { visibility: visible; }
+  .mark:has(canvas[data-active]) img { opacity: 0; }
+}
+
+@media (max-width: 800px) {
+  .mark { height: 74px; }
+}

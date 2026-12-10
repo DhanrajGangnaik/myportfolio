@@ -1,0 +1,384 @@
+{
+  "A": [
+    {
+      "width": 1440,
+      "overflow": false,
+      "media": [
+        693.55,
+        161.5,
+        687.86,
+        619
+      ],
+      "blend": "screen",
+      "source": "hero-original.mp4",
+      "name": [
+        58.59,
+        265.5,
+        695.83,
+        173
+      ],
+      "surname": [
+        58.59,
+        418.98,
+        771.73,
+        173
+      ],
+      "font": "display, \"display Fallback\", Arial, Helvetica, sans-serif",
+      "logo": "/artwork/dg-monogram.webp",
+      "domain": "Arial, Helvetica, sans-serif"
+    },
+    {
+      "width": 390,
+      "overflow": false,
+      "media": [
+        19,
+        320.39,
+        352,
+        268.69
+      ],
+      "blend": "screen",
+      "source": "hero-original-mobile.mp4",
+      "name": [
+        19,
+        187.09,
+        273.31,
+        67
+      ],
+      "surname": [
+        19,
+        251.73,
+        303.86,
+        67
+      ],
+      "font": "display, \"display Fallback\", Arial, Helvetica, sans-serif",
+      "logo": "/artwork/dg-monogram.webp",
+      "domain": "Arial, Helvetica, sans-serif"
+    },
+    {
+      "width": 768,
+      "overflow": false,
+      "media": [
+        312.2,
+        146.38,
+        430.8,
+        469
+      ],
+      "blend": "screen",
+      "source": "hero-original.mp4",
+      "name": [
+        25,
+        226.38,
+        424.13,
+        105
+      ],
+      "surname": [
+        111.16,
+        330.86,
+        470.39,
+        105
+      ],
+      "font": "display, \"display Fallback\", Arial, Helvetica, sans-serif",
+      "logo": "/artwork/dg-monogram.webp",
+      "domain": "Arial, Helvetica, sans-serif"
+    },
+    {
+      "width": 320,
+      "overflow": false,
+      "media": [
+        19,
+        301.48,
+        282,
+        287.59
+      ],
+      "blend": "screen",
+      "source": "hero-original-mobile.mp4",
+      "name": [
+        19,
+        189.09,
+        224.27,
+        55
+      ],
+      "surname": [
+        19,
+        244.28,
+        249.33,
+        55
+      ],
+      "font": "display, \"display Fallback\", Arial, Helvetica, sans-serif",
+      "logo": "/artwork/dg-monogram.webp",
+      "domain": "Arial, Helvetica, sans-serif"
+    },
+    {
+      "width": 1920,
+      "overflow": false,
+      "media": [
+        1042.2,
+        161.5,
+        740,
+        739
+      ],
+      "blend": "screen",
+      "source": "hero-original.mp4",
+      "name": [
+        137.8,
+        263.5,
+        759.34,
+        188
+      ],
+      "surname": [
+        137.8,
+        428.44,
+        842.17,
+        188
+      ],
+      "font": "display, \"display Fallback\", Arial, Helvetica, sans-serif",
+      "logo": "/artwork/dg-monogram.webp",
+      "domain": "Arial, Helvetica, sans-serif"
+    },
+    {
+      "width": 581,
+      "overflow": false,
+      "media": [
+        237.41,
+        146.38,
+        318.59,
+        469
+      ],
+      "blend": "screen",
+      "source": "hero-original.mp4",
+      "name": [
+        25,
+        230.38,
+        320.86,
+        79
+      ],
+      "surname": [
+        88.72,
+        316.23,
+        355.88,
+        79
+      ],
+      "font": "display, \"display Fallback\", Arial, Helvetica, sans-serif",
+      "logo": "/artwork/dg-monogram.webp",
+      "domain": "Arial, Helvetica, sans-serif"
+    },
+    {
+      "width": 580,
+      "overflow": false,
+      "media": [
+        141,
+        371.69,
+        420,
+        217.39
+      ],
+      "blend": "screen",
+      "source": "hero-original-mobile.mp4",
+      "name": [
+        19,
+        184.09,
+        406.47,
+        99
+      ],
+      "surname": [
+        19,
+        274.39,
+        451.89,
+        99
+      ],
+      "font": "display, \"display Fallback\", Arial, Helvetica, sans-serif",
+      "logo": "/artwork/dg-monogram.webp",
+      "domain": "Arial, Helvetica, sans-serif"
+    }
+  ],
+  "B": [
+    {
+      "width": 1440,
+      "overflow": false,
+      "media": [
+        693.55,
+        161.5,
+        687.86,
+        619
+      ],
+      "blend": "screen",
+      "source": "hero-original.mp4",
+      "name": [
+        83.06,
+        294.48,
+        556.22,
+        175
+      ],
+      "surname": [
+        83.06,
+        461.69,
+        568.17,
+        124
+      ],
+      "font": "signature, \"signature Fallback\", Georgia, serif",
+      "logo": "/artwork/dg-monogram.webp",
+      "domain": "Arial, Helvetica, sans-serif"
+    },
+    {
+      "width": 390,
+      "overflow": false,
+      "media": [
+        19,
+        320.39,
+        352,
+        268.69
+      ],
+      "blend": "screen",
+      "source": "hero-original-mobile.mp4",
+      "name": [
+        19,
+        167.09,
+        248.48,
+        78
+      ],
+      "surname": [
+        19,
+        239.75,
+        284.09,
+        63
+      ],
+      "font": "signature, \"signature Fallback\", Georgia, serif",
+      "logo": "/artwork/dg-monogram.webp",
+      "domain": "Arial, Helvetica, sans-serif"
+    },
+    {
+      "width": 768,
+      "overflow": false,
+      "media": [
+        312.2,
+        146.38,
+        430.8,
+        469
+      ],
+      "blend": "screen",
+      "source": "hero-original.mp4",
+      "name": [
+        43,
+        274,
+        249.55,
+        79
+      ],
+      "surname": [
+        43,
+        349.3,
+        254.91,
+        56
+      ],
+      "font": "signature, \"signature Fallback\", Georgia, serif",
+      "logo": "/artwork/dg-monogram.webp",
+      "domain": "Arial, Helvetica, sans-serif"
+    },
+    {
+      "width": 320,
+      "overflow": false,
+      "media": [
+        19,
+        301.48,
+        282,
+        287.59
+      ],
+      "blend": "screen",
+      "source": "hero-original-mobile.mp4",
+      "name": [
+        19,
+        167.09,
+        203.89,
+        65
+      ],
+      "surname": [
+        19,
+        227.17,
+        233.11,
+        51
+      ],
+      "font": "signature, \"signature Fallback\", Georgia, serif",
+      "logo": "/artwork/dg-monogram.webp",
+      "domain": "Arial, Helvetica, sans-serif"
+    },
+    {
+      "width": 1920,
+      "overflow": false,
+      "media": [
+        1042.2,
+        161.5,
+        740,
+        739
+      ],
+      "blend": "screen",
+      "source": "hero-original.mp4",
+      "name": [
+        167.8,
+        319.69,
+        691.86,
+        218
+      ],
+      "surname": [
+        167.8,
+        528.08,
+        706.8,
+        155
+      ],
+      "font": "signature, \"signature Fallback\", Georgia, serif",
+      "logo": "/artwork/dg-monogram.webp",
+      "domain": "Arial, Helvetica, sans-serif"
+    },
+    {
+      "width": 581,
+      "overflow": false,
+      "media": [
+        237.41,
+        146.38,
+        318.59,
+        469
+      ],
+      "blend": "screen",
+      "source": "hero-original.mp4",
+      "name": [
+        43,
+        273,
+        180.08,
+        57
+      ],
+      "surname": [
+        43,
+        327.66,
+        183.94,
+        40
+      ],
+      "font": "signature, \"signature Fallback\", Georgia, serif",
+      "logo": "/artwork/dg-monogram.webp",
+      "domain": "Arial, Helvetica, sans-serif"
+    },
+    {
+      "width": 580,
+      "overflow": false,
+      "media": [
+        141,
+        371.69,
+        420,
+        217.39
+      ],
+      "blend": "screen",
+      "source": "hero-original-mobile.mp4",
+      "name": [
+        19,
+        167.09,
+        312,
+        99
+      ],
+      "surname": [
+        19,
+        258.09,
+        359.02,
+        78
+      ],
+      "font": "signature, \"signature Fallback\", Georgia, serif",
+      "logo": "/artwork/dg-monogram.webp",
+      "domain": "Arial, Helvetica, sans-serif"
+    }
+  ]
+}

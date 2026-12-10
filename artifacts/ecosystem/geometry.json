@@ -11,7 +11,7 @@
     "width": 318,
     "active": "languages",
     "mode": "mobile",
-    "height": 786.8316474393771,
+    "height": 826.8316474393771,
     "iconSize": 34,
     "technologyCount": 69
   },
@@ -27,7 +27,7 @@
     "width": 318,
     "active": "compute",
     "mode": "mobile",
-    "height": 662.8316474393771,
+    "height": 702.8316474393771,
     "iconSize": 34,
     "technologyCount": 69
   },
@@ -51,7 +51,7 @@
     "width": 318,
     "active": "networking",
     "mode": "mobile",
-    "height": 582.8316474393771,
+    "height": 742.8316474393771,
     "iconSize": 34,
     "technologyCount": 69
   },
@@ -75,7 +75,7 @@
     "width": 318,
     "active": "security",
     "mode": "mobile",
-    "height": 662.8316474393771,
+    "height": 702.8316474393771,
     "iconSize": 34,
     "technologyCount": 69
   },
@@ -83,7 +83,7 @@
     "width": 318,
     "active": "systems",
     "mode": "mobile",
-    "height": 666.8316474393771,
+    "height": 826.8316474393771,
     "iconSize": 34,
     "technologyCount": 69
   },
@@ -115,7 +115,7 @@
     "width": 358,
     "active": "compute",
     "mode": "mobile",
-    "height": 698,
+    "height": 738,
     "iconSize": 34,
     "technologyCount": 69
   },
@@ -171,7 +171,7 @@
     "width": 358,
     "active": "systems",
     "mode": "mobile",
-    "height": 698,
+    "height": 778,
     "iconSize": 34,
     "technologyCount": 69
   },
@@ -187,7 +187,7 @@
     "width": 373,
     "active": "languages",
     "mode": "mobile",
-    "height": 837,
+    "height": 797,
     "iconSize": 34,
     "technologyCount": 69
   },
@@ -203,7 +203,7 @@
     "width": 373,
     "active": "compute",
     "mode": "mobile",
-    "height": 713,
+    "height": 753,
     "iconSize": 34,
     "technologyCount": 69
   },
@@ -259,7 +259,7 @@
     "width": 373,
     "active": "systems",
     "mode": "mobile",
-    "height": 633,
+    "height": 793,
     "iconSize": 34,
     "technologyCount": 69
   },
@@ -275,7 +275,7 @@
     "width": 388,
     "active": "languages",
     "mode": "mobile",
-    "height": 812,
+    "height": 772,
     "iconSize": 34,
     "technologyCount": 69
   },
@@ -347,7 +347,7 @@
     "width": 388,
     "active": "systems",
     "mode": "mobile",
-    "height": 648,
+    "height": 808,
     "iconSize": 34,
     "technologyCount": 69
   },
@@ -363,7 +363,7 @@
     "width": 412,
     "active": "languages",
     "mode": "mobile",
-    "height": 836,
+    "height": 796,
     "iconSize": 34,
     "technologyCount": 69
   },
@@ -435,7 +435,7 @@
     "width": 412,
     "active": "systems",
     "mode": "mobile",
-    "height": 672,
+    "height": 832,
     "iconSize": 34,
     "technologyCount": 69
   },
@@ -451,7 +451,7 @@
     "width": 428,
     "active": "languages",
     "mode": "mobile",
-    "height": 852,
+    "height": 772,
     "iconSize": 34,
     "technologyCount": 69
   },
@@ -523,7 +523,7 @@
     "width": 428,
     "active": "systems",
     "mode": "mobile",
-    "height": 688,
+    "height": 848,
     "iconSize": 34,
     "technologyCount": 69
   },
@@ -532,47 +532,47 @@
     "active": null,
     "mode": "complete",
     "height": 766,
-    "iconSize": 16,
+    "iconSize": 23.308695652173913,
     "technologyCount": 69
   },
   {
     "width": 940,
     "active": null,
     "mode": "complete",
-    "height": 940,
-    "iconSize": 24,
+    "height": 780,
+    "iconSize": 22.826086956521745,
     "technologyCount": 69
   },
   {
     "width": 1176,
     "active": null,
     "mode": "complete",
-    "height": 1176,
-    "iconSize": 30,
+    "height": 780,
+    "iconSize": 22.826086956521745,
     "technologyCount": 69
   },
   {
     "width": 1320,
     "active": null,
     "mode": "complete",
-    "height": 1320,
-    "iconSize": 34,
+    "height": 780,
+    "iconSize": 23.826086956521745,
     "technologyCount": 69
   },
   {
     "width": 1760,
     "active": null,
     "mode": "complete",
-    "height": 1320,
-    "iconSize": 34,
+    "height": 780,
+    "iconSize": 23.826086956521745,
     "technologyCount": 69
   },
   {
     "width": 2340,
     "active": null,
     "mode": "complete",
-    "height": 1320,
-    "iconSize": 34,
+    "height": 780,
+    "iconSize": 23.826086956521745,
     "technologyCount": 69
   }
 ]

@@ -1,0 +1,98 @@
+/* The preview's display face is opt-in. Technical labels inherit the original stack. */
+.signature,
+.biography .section-heading h2,
+.journal-page:has(> div > .journal-entry) > h1 {
+  font-family: var(--font-signature), Georgia, serif;
+  font-weight: 400;
+  font-synthesis: none;
+  letter-spacing: 0;
+}
+
+.hero:has(.original-media) .hero-name {
+  left: clamp(18px, 1.7vw, 30px);
+  width: calc(46% - clamp(18px, 1.7vw, 30px));
+  top: 21%;
+  container-type: inline-size;
+}
+
+.hero-name > .signature {
+  width: max-content;
+  font-size: min(29cqw, 245px);
+  line-height: 1.07;
+  pointer-events: auto;
+}
+
+.hero:has(.original-media) .hero-name > span:last-child {
+  width: max-content;
+  margin: 0;
+  font-size: min(18.7cqw, 164px);
+  line-height: 0.94;
+  letter-spacing: -0.064em;
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .hero-name > .signature:hover {
+    animation: signature-register 520ms ease-out;
+  }
+  @keyframes signature-register {
+    30% { text-shadow: -1.5px 0 #00d9ff99, 1px 0 #e6009d75; }
+    100% { text-shadow: 0 0 transparent; }
+  }
+}
+
+.biography .section-heading h2,
+.journal-page:has(> div > .journal-entry) > h1 {
+  line-height: 1.1;
+  font-size: clamp(3.4rem, 7.6vw, 8rem);
+}
+
+/* A small engraved finial sits on the section rule. */
+.section-heading::before {
+  content: "";
+  position: absolute;
+  bottom: -4px;
+  right: 0;
+  width: 42px;
+  height: 9px;
+  background: var(--background);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='42' height='9' viewBox='0 0 42 9' fill='none' stroke='%23787a80' stroke-width='.8'%3E%3Cpath d='M0 4.5h11c6 0 9-3.5 14-3.5-2 2-3 3.5-7 3.5 4 0 5 1.5 7 3.5-5 0-8-3.5-14-3.5m16 0 4-2.5 4 2.5-4 2.5zM35 4.5h7'/%3E%3C/svg%3E");
+  z-index: 1;
+}
+
+.correspondence h2 > .signature {
+  display: block;
+  line-height: 1.05;
+}
+
+.footer .signature {
+  display: inline-block;
+  margin-inline-start: 0.4em;
+  font-size: 1.5rem;
+  line-height: 1.15;
+  color: var(--foreground);
+  vertical-align: middle;
+}
+
+@media (min-width: 581px) and (max-width: 800px) {
+  .hero:has(.original-media) .hero-name {
+    width: calc(39% - 18px);
+    top: 27%;
+  }
+}
+
+@media (max-width: 580px) {
+  .hero:has(.original-media) .hero-name {
+    width: 100%;
+    left: 0;
+    top: 38px;
+  }
+  .hero-name > .signature {
+    font-size: clamp(55px, 19.4vw, 95px);
+    line-height: 1;
+  }
+  .hero:has(.original-media) .hero-name > span:last-child {
+    margin-top: 1px;
+    font-size: clamp(40px, 14vw, 69px);
+  }
+  .section-heading::before { width: 32px; background-position: right; }
+}

@@ -21,75 +21,42 @@ const base = process.env.QA_BASE_URL || "http://localhost:3001";
     page.on("pageerror", (e) => errors.push(e.message));
     await page.goto(base);
     await page.locator(".orrery.in-view").waitFor();
-    await page.evaluate(() =>
-      window.scrollTo({
-        top:
-          document.querySelector("#disciplines").getBoundingClientRect().top +
-          scrollY,
-        behavior: "instant",
-      }),
-    );
+    const heading = page.locator("#projects .section-heading");
+    // Revisit the same position from the other direction. The visual state
+    // should depend only on where the reader is, including after a jump.
+    const samples = [];
+    for (const fraction of [0.9, 0.5, 0.9]) {
+      await heading.evaluate((element, position) => {
+        window.scrollTo({
+          top: scrollY + element.getBoundingClientRect().top - innerHeight * position,
+          behavior: "instant",
+        });
+      }, fraction);
+      await page.waitForFunction((edge) => {
+        const opacity = getComputedStyle(document.querySelector("#projects h2")).opacity;
+        return edge ? Number(opacity) < 0.95 : opacity === "1";
+      }, fraction > 0.5);
+      samples.push(await heading.locator("h2").evaluate(el => getComputedStyle(el).translate));
+    }
+    assert.equal(samples[0], samples[2], name + " reversible scroll");
+    assert.notEqual(samples[0], samples[1], name + " motion tracks scroll");
     await page.waitForFunction(() =>
-      document.querySelector(".discipline").classList.contains("has-entered"),
-    );
-    const running = await page
-      .locator(".discipline")
-      .first()
-      .evaluate((el) =>
-        el.getAnimations().some((a) => a.playState === "running"),
-      );
-    assert.equal(running, true, name + " entrance animation");
-    const delays = await page
-      .locator(".discipline")
-      .evaluateAll((elements) =>
-        elements
-          .slice(0, 3)
-          .map((el) => el.getAnimations()[0]?.effect.getTiming().delay),
-      );
-    assert.deepEqual(delays, [0, 90, 180], name + " stagger timing");
-    await page.waitForFunction(
-      () =>
-        +document
-          .querySelector(".scroll-progress")
-          .style.getPropertyValue("--reading-progress") > 0,
-    );
-    await page.waitForFunction(
-      () => !document.querySelector(".discipline").getAnimations().length,
-    );
-    await page.evaluate(() => window.scrollTo({ top: 0, behavior: "instant" }));
-    await page.evaluate(() =>
-      window.scrollTo({
-        top:
-          document.querySelector("#disciplines").getBoundingClientRect().top +
-          scrollY,
-        behavior: "instant",
-      }),
-    );
-    assert.equal(
-      await page
-        .locator(".discipline")
-        .first()
-        .evaluate((el) => el.getAnimations().length),
-      0,
-      name + " reveals once",
+      +document.querySelector(".scroll-progress").style.getPropertyValue("--reading-progress") > 0,
     );
     await page.locator(".exhibit-art").first().scrollIntoViewIfNeeded();
-    await page.waitForFunction(
-      () =>
-        document
-          .querySelector(".exhibit-art")
-          .style.getPropertyValue("--scene-shift") !== "",
+    await page.waitForFunction(() =>
+      document.querySelector(".exhibit").style.getPropertyValue("--scene-shift") !== "",
     );
     await page.emulateMedia({ reducedMotion: "reduce" });
     await page.waitForFunction(
       () =>
         document
-          .querySelector(".exhibit-art")
+          .querySelector(".exhibit")
           .style.getPropertyValue("--scene-shift") === "",
     );
     assert.equal(
       await page
-        .locator(".exhibit-art .engraving")
+        .locator(".project-relief")
         .first()
         .evaluate((el) => getComputedStyle(el).translate),
       "none",
@@ -108,9 +75,7 @@ const base = process.env.QA_BASE_URL || "http://localhost:3001";
         }),
       );
       await page.waitForFunction(() =>
-        document
-          .querySelector(".exhibit-art")
-          .classList.contains("has-entered"),
+        document.querySelector("#projects .section-heading").style.getPropertyValue("--flow-opacity") !== "",
       );
       assert.equal(
         await page.evaluate(
@@ -142,7 +107,7 @@ const base = process.env.QA_BASE_URL || "http://localhost:3001";
     await fallback.goto(base);
     assert.equal(
       await fallback
-        .locator(".discipline")
+        .locator(".exhibit-body")
         .first()
         .evaluate((el) => getComputedStyle(el).opacity),
       "1",
@@ -151,8 +116,7 @@ const base = process.env.QA_BASE_URL || "http://localhost:3001";
     results.push({
       browser: name,
       entrances: "passed",
-      stagger: "passed",
-      replay: "once",
+      scrollDirection: "reversible",
       progress: "passed",
       parallax: "passed",
       reducedMotion: "passed",

@@ -1,0 +1,58 @@
+--- a/src/app/page.tsx
++++ b/src/app/page.tsx
+@@ -67,7 +67,7 @@
+             FORM / FIELD / FREQUENCY
+           </div>
+           <h1 className="hero-name" aria-label="Dhanraj Gangnaik">
+-            <span>DHANRAJ</span>
++            <span className="signature">Dhanraj</span>
+             <span>
+               GANGNAIK<span className="name-period">.</span>
+             </span>
+@@ -281,7 +281,7 @@
+       </section>
+       <section className="correspondence section" id="contact">
+         <span className="eyebrow">CORRESPONDENCE</span>
+-        <h2>LET’S BUILD SOMETHING.</h2>
++        <h2><span className="signature">Let’s build</span> SOMETHING.</h2>
+         <p>
+           I welcome conversations about engineering, technology, research,
+           collaboration and ambitious ideas.
+--- a/src/app/layout.tsx
++++ b/src/app/layout.tsx
+@@ -4,10 +4,17 @@
+ import { Navigation } from "@/components/estate/navigation";
+ import { DATA } from "@/data/resume";
+ import "./globals.css";
++import "./cyber-gothic.css";
+ const display = localFont({
+   src: "../../public/fonts/ClashDisplay-Semibold.ttf",
+   variable: "--font-display",
+   display: "swap",
++});
++const signature = localFont({
++  src: "../../public/fonts/unifrakturmaguntia/UnifrakturMaguntia-Book.ttf",
++  variable: "--font-signature",
++  display: "swap",
++  weight: "400",
+ });
+ const title = "Dhanraj Gangnaik | Engineer, Builder & Technology Explorer";
+ const description =
+@@ -60,7 +67,7 @@
+   ];
+   return (
+     <html lang="en">
+-      <body className={display.variable}>
++      <body className={`${display.variable} ${signature.variable}`}>
+         <a className="skip-link" href="#main">
+           Skip to content
+         </a>
+@@ -74,7 +81,7 @@
+           <Navigation />
+           <main id="main">{children}</main>
+           <footer className="footer">
+-            <span>© {new Date().getFullYear()} Dhanraj Gangnaik</span>
++            <span>© {new Date().getFullYear()} <span className="signature">Dhanraj Gangnaik</span></span>
+             <span>BUILT WITH INTENTION. DRIVEN BY CURIOSITY.</span>
+             <Link href="/#home">Back to the beginning ↑</Link>
+           </footer>

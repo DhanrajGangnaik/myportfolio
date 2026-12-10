@@ -1,5 +1,6 @@
 import { clamp, ease, lerp, TAU } from "./radial-layout-engine";
-export const CORE_SAMPLES = 64,
+export const IDLE_CORE_COLOR = "#ED6213";
+export const CORE_SAMPLES = 192,
   MAX_FILAMENTS = 64;
 export type ReactionReason =
   | "idle"
@@ -40,90 +41,43 @@ function writeFormation(
   u: number,
   filament: number,
 ) {
-  const p = filament * 2.399963229728653,
-    a = u * TAU,
-    time = t * config.speed;
-  const wave = Math.sin(a * config.frequency + p * 0.23 + time * 0.71),
-    fine = Math.sin(a * config.secondary - time * 0.43 + p * 0.61);
-  const radius = 0.54 + config.amplitude * 0.19 * wave + 0.12 * fine;
-  const bend = config.curvature * Math.sin(a * 2 + p * 0.15 + time * 0.37);
-  let x = 0,
-    y = 0;
-  switch (config.family) {
-    case 0: {
-      const twist = a + config.twist * Math.sin(a * 3 + time + p * 0.07);
-      x = Math.cos(twist) * radius;
-      y = Math.sin(a + bend) * radius;
-      break;
-    }
-    case 1:
-      x = Math.sin(a + bend) * (0.58 + 0.18 * Math.sin(p + time * 0.3));
-      y = Math.sin(a * 2 + p * 0.08 + time * 0.19) * 0.44 + Math.cos(a) * 0.13;
-      break;
-    case 2: {
-      const r = radius * (0.76 + 0.26 * Math.sin(a * 3 + time * 0.4 + p * 0.1));
-      x = Math.cos(a + bend) * r;
-      y = Math.sin(a - bend) * r;
-      break;
-    }
-    case 3:
-      x = Math.cos(a) * radius * (0.7 + 0.2 * Math.cos(a * 5 - time));
-      y =
-        Math.sin(a + config.twist * 0.4) * radius +
-        Math.sin(a * 3 + p * 0.14) * 0.12;
-      break;
-    case 4:
-      x = Math.sin(a + Math.cos(a * 3 + time * 0.25) * 0.3) * radius;
-      y = Math.cos(a * 2 + p * 0.09) * radius * 0.74;
-      break;
-    case 5:
-      x =
-        Math.sin(a * 2 + bend + p * 0.06) * 0.48 +
-        Math.sin(a * 5 - time * 0.4) * 0.12;
-      y = Math.cos(a * 3 + p * 0.04 + time * 0.13) * 0.45;
-      break;
-    case 6: {
-      const warp = a + radius * config.twist + time * 0.14;
-      x = Math.cos(warp) * radius;
-      y = Math.sin(warp) * radius * (0.75 + 0.2 * Math.cos(a * 2 + p));
-      break;
-    }
-    case 7:
-      x =
-        Math.sin(a + bend) * 0.58 +
-        Math.sin(a * 3 - time * 0.36 + p * 0.12) * 0.13;
-      y = Math.cos(a * 2 + time * 0.15 + p * 0.09) * 0.43 + Math.sin(a) * 0.15;
-      break;
-    case 8: {
-      const r = radius * (0.7 + 0.22 * Math.sin(a * 2 + p * 0.2));
-      x = Math.cos(a + wave * 0.22) * r;
-      y = Math.sin(a) * r + Math.cos(a * 4 - time * 0.3 + p * 0.08) * 0.12;
-      break;
-    }
-    default:
-      x = Math.cos(a + bend) * radius + Math.sin(a * 4 + time * 0.2) * 0.11;
-      y = Math.sin(a + fine * 0.15) * radius * 0.84;
+  // Periodic toroidal / harmonic ribbons share one continuous surface.
+  // Filaments differ in phase, rather than receiving independent vertex noise.
+  const phase = filament * TAU / 36;
+  const a = u * TAU;
+  const time = t * config.speed;
+  const lobes = 2 + config.family % 3;
+  const warp = a + 0.13 * config.twist * Math.sin(2 * a + time * 0.23);
+  const v = lobes * a + phase + time * 0.3;
+  const radius = 0.66 + 0.16 * Math.cos(v) +
+    0.055 * config.amplitude * Math.sin(3 * a + time * 0.17);
+  let x = radius * Math.cos(warp);
+  let y = radius * Math.sin(warp) * (0.68 + config.family % 3 * 0.09) +
+    0.16 * Math.sin(v);
+  if (config.family >= 5) {
+    x = 0.66 * Math.sin(a + 0.18 * Math.sin(v)) + 0.15 * Math.cos(v);
+    y = 0.50 * Math.sin(2 * a + time * 0.12) + 0.17 * Math.sin(v + phase * 0.1);
   }
-  const slow = time * 0.055 * config.spin,
-    cs = Math.cos(slow),
-    sn = Math.sin(slow);
+  const slow = time * 0.055 * config.spin;
+  const cs = Math.cos(slow), sn = Math.sin(slow);
   buffer[index] = (x * cs - y * sn) * config.scale * config.elongation;
-  buffer[index + 1] = ((x * sn + y * cs) * config.scale) / config.elongation;
+  buffer[index + 1] = (x * sn + y * cs) * config.scale / config.elongation;
+
 }
 export class CoreFormationGenerator {
   readonly points = new Float32Array(MAX_FILAMENTS * CORE_SAMPLES * 2);
   private frozen = new Float32Array(this.points.length);
   private scratch = new Float32Array(2);
-  private colorFrom = rgb("#00CDE8");
-  private colorTo = rgb("#00CDE8");
+  private colorFrom = rgb(IDLE_CORE_COLOR);
+  private colorTo = rgb(IDLE_CORE_COLOR);
   readonly color = new Float64Array(this.colorFrom);
   private changedAt = -10;
-  private previousDensity = 48;
+  private previousDensity = 32;
   private previousIntensity = 0.65;
   private lastFamily = -1;
   private serial = 0;
   configuration: Formation;
-  density = 48;
+  density = 32;
   intensity = 0.65;
   constructor(
     private notify: (
@@ -141,15 +95,15 @@ export class CoreFormationGenerator {
     return {
       family,
       phase: Math.random() * TAU,
-      frequency: 2 + Math.random() * 3.6,
-      secondary: 5 + Math.random() * 4.8,
+      frequency: 2 + Math.floor(Math.random() * 3),
+      secondary: 3 + Math.floor(Math.random() * 3),
       amplitude: 0.55 + Math.random() * 0.85,
       curvature: 0.12 + Math.random() * 0.5,
       twist: 0.3 + Math.random() * 1.5,
       spin: Math.random() < 0.5 ? -1 : 1,
       speed: 0.24 + Math.random() * 0.38,
       elongation: 0.9 + Math.random() * 0.2,
-      density: 36 + Math.floor(Math.random() * 28),
+      density: 28 + Math.floor(Math.random() * 9),
       scale: contraction
         ? 0.67 + Math.random() * 0.16
         : 0.9 + Math.random() * 0.22,

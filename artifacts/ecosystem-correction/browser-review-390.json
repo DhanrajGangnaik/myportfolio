@@ -1,0 +1,341 @@
+{
+  "desktop": [],
+  "mobile": [
+    {
+      "width": 390,
+      "height": 844,
+      "visibleLogos": 0,
+      "reactions": [
+        {
+          "family": 9,
+          "phase": 3.9321093127109634,
+          "frequency": 4,
+          "secondary": 5,
+          "amplitude": 0.977670755431001,
+          "curvature": 0.5030145116382714,
+          "twist": 1.3390143875148006,
+          "spin": 1,
+          "speed": 0.5523645099960595,
+          "elongation": 0.996158325001002,
+          "density": 30,
+          "scale": 0.9795353976175929,
+          "intensity": 1.391681004076164,
+          "duration": 1.3303627686871913,
+          "signature": "mxfw86as-2-zjw65ed",
+          "reason": "engagement"
+        },
+        {
+          "family": 8,
+          "phase": 0.9210035495784638,
+          "frequency": 2,
+          "secondary": 3,
+          "amplitude": 0.5957494181223348,
+          "curvature": 0.3881198411633683,
+          "twist": 1.344190193343491,
+          "spin": 1,
+          "speed": 0.25854243537392746,
+          "elongation": 0.9378414751289137,
+          "density": 36,
+          "scale": 0.9660230585525998,
+          "intensity": 1.304916411755622,
+          "duration": 0.9511561884986404,
+          "signature": "mxfw86n2-3-7eveftk",
+          "reason": "absorption"
+        },
+        {
+          "family": 4,
+          "phase": 0.07564424491047864,
+          "frequency": 2,
+          "secondary": 4,
+          "amplitude": 0.677822848387541,
+          "curvature": 0.1350328493023913,
+          "twist": 1.0778111458858208,
+          "spin": -1,
+          "speed": 0.4774268355935398,
+          "elongation": 1.0202169116588407,
+          "density": 35,
+          "scale": 1.0058352055074005,
+          "intensity": 1.2645950278167455,
+          "duration": 1.0022650460629836,
+          "signature": "mxfw890f-4-ohi5h6t",
+          "reason": "switch"
+        },
+        {
+          "family": 9,
+          "phase": 1.1518222666373186,
+          "frequency": 4,
+          "secondary": 5,
+          "amplitude": 1.1066838536482915,
+          "curvature": 0.14245967451884334,
+          "twist": 1.558301379307016,
+          "spin": 1,
+          "speed": 0.516168147025093,
+          "elongation": 1.0408526323018585,
+          "density": 30,
+          "scale": 1.1056049333760747,
+          "intensity": 1.3472202414231025,
+          "duration": 1.1119198227643055,
+          "signature": "mxfw894n-5-h1x404s",
+          "reason": "switch"
+        },
+        {
+          "family": 6,
+          "phase": 5.984190135897151,
+          "frequency": 4,
+          "secondary": 5,
+          "amplitude": 1.1279718083035426,
+          "curvature": 0.3793181690998343,
+          "twist": 1.2191547892661205,
+          "spin": -1,
+          "speed": 0.32324306570714184,
+          "elongation": 1.0019488180659726,
+          "density": 36,
+          "scale": 1.0772659367337587,
+          "intensity": 1.2685804865141235,
+          "duration": 1.0424896032548476,
+          "signature": "mxfw898k-6-uucvc1l",
+          "reason": "switch"
+        },
+        {
+          "family": 1,
+          "phase": 4.990613376570523,
+          "frequency": 4,
+          "secondary": 5,
+          "amplitude": 1.3368156397469506,
+          "curvature": 0.20281755020326753,
+          "twist": 0.4018449992367408,
+          "spin": 1,
+          "speed": 0.3608980438788912,
+          "elongation": 1.0751108224645423,
+          "density": 29,
+          "scale": 0.9122048598466831,
+          "intensity": 1.0577788236688874,
+          "duration": 1.250967224229957,
+          "signature": "mxfw89ci-7-zi77mnd",
+          "reason": "switch"
+        },
+        {
+          "family": 0,
+          "phase": 4.1471043044615366,
+          "frequency": 2,
+          "secondary": 5,
+          "amplitude": 0.5800709173170855,
+          "curvature": 0.4705253860316798,
+          "twist": 0.4975278088580349,
+          "spin": 1,
+          "speed": 0.6157090450441134,
+          "elongation": 1.0991683648192436,
+          "density": 28,
+          "scale": 1.0619949328430582,
+          "intensity": 1.1476936148378742,
+          "duration": 0.8604203073328082,
+          "signature": "mxfw89p8-8-ciaqs0n",
+          "reason": "absorption"
+        },
+        {
+          "family": 8,
+          "phase": 2.8061751956940846,
+          "frequency": 2,
+          "secondary": 4,
+          "amplitude": 1.167292544861951,
+          "curvature": 0.3788841512970845,
+          "twist": 0.5339539789124935,
+          "spin": -1,
+          "speed": 0.397129206259467,
+          "elongation": 1.0154634678933243,
+          "density": 30,
+          "scale": 0.7234675354071154,
+          "intensity": 1.194209754329251,
+          "duration": 1.0145569973053157,
+          "signature": "mxfw8btb-9-pgffmcm",
+          "reason": "disengagement"
+        },
+        {
+          "family": 6,
+          "phase": 6.120450844453552,
+          "frequency": 2,
+          "secondary": 5,
+          "amplitude": 1.1020805668861566,
+          "curvature": 0.4539460771245603,
+          "twist": 1.5493084375186432,
+          "spin": 1,
+          "speed": 0.3236387720537923,
+          "elongation": 1.0045333437723691,
+          "density": 34,
+          "scale": 1.0419592362126322,
+          "intensity": 1.1765464235658099,
+          "duration": 1.166222898560959,
+          "signature": "mxfw8c6l-a-nujy8lo",
+          "reason": "retraction"
+        }
+      ],
+      "performance": [
+        {
+          "workMs": 2.066666666666667,
+          "p95Ms": 3,
+          "frameMs": 16.66716666666667,
+          "fps": 59.99820005399837,
+          "filaments": 28,
+          "dpr": 1,
+          "mobile": true
+        },
+        {
+          "workMs": 2.1166666666666667,
+          "p95Ms": 3,
+          "frameMs": 16.02133333333332,
+          "fps": 62.416777629826946,
+          "filaments": 28,
+          "dpr": 1,
+          "mobile": true
+        },
+        {
+          "workMs": 2.658333333333333,
+          "p95Ms": 4,
+          "frameMs": 16.66633333333334,
+          "fps": 60.001200024000454,
+          "filaments": 28,
+          "dpr": 1,
+          "mobile": true
+        },
+        {
+          "workMs": 3.566666666666667,
+          "p95Ms": 4,
+          "frameMs": 16.666499999999996,
+          "fps": 60.00060000600008,
+          "filaments": 28,
+          "dpr": 1,
+          "mobile": true
+        },
+        {
+          "workMs": 2.533333333333333,
+          "p95Ms": 4,
+          "frameMs": 16.411833333333334,
+          "fps": 60.931644849752715,
+          "filaments": 28,
+          "dpr": 1,
+          "mobile": true
+        },
+        {
+          "workMs": 2.4,
+          "p95Ms": 3,
+          "frameMs": 16.42033333333334,
+          "fps": 60.90010353017598,
+          "filaments": 28,
+          "dpr": 1,
+          "mobile": true
+        }
+      ],
+      "activations": [
+        {
+          "id": "html5",
+          "time": 7.458980000000002,
+          "front": 1,
+          "power": 0.035861965309679174
+        },
+        {
+          "id": "css3",
+          "time": 7.492320000000002,
+          "front": 1,
+          "power": 0.028370772979404858
+        },
+        {
+          "id": "javascript",
+          "time": 7.525660000000002,
+          "front": 1,
+          "power": 0.05241620587777776
+        },
+        {
+          "id": "java",
+          "time": 7.6089800000000025,
+          "front": 1,
+          "power": 0.05851763451924902
+        },
+        {
+          "id": "python",
+          "time": 7.625640000000002,
+          "front": 1,
+          "power": 0.050617500583342266
+        },
+        {
+          "id": "solidity",
+          "time": 7.658980000000002,
+          "front": 1,
+          "power": 0.04668918531674617
+        },
+        {
+          "id": "rust",
+          "time": 7.742300000000004,
+          "front": 1,
+          "power": 0.03751544631337609
+        },
+        {
+          "id": "typescript",
+          "time": 7.8089600000000035,
+          "front": 1,
+          "power": 0.04819279318864715
+        },
+        {
+          "id": "bash",
+          "time": 7.8420400000000035,
+          "front": 1,
+          "power": 0.03995419230808546
+        },
+        {
+          "id": "go",
+          "time": 7.858960000000003,
+          "front": 1,
+          "power": 0.028070915153223026
+        },
+        {
+          "id": "cplusplus",
+          "time": 7.925620000000003,
+          "front": 1,
+          "power": 0.06210539597464141
+        },
+        {
+          "id": "c",
+          "time": 7.957960000000003,
+          "front": 1,
+          "power": 0.0569354980755279
+        },
+        {
+          "id": "csharp",
+          "time": 8.025620000000004,
+          "front": 1,
+          "power": 0.03616444638456101
+        },
+        {
+          "id": "llama",
+          "time": 11.428340000000027,
+          "front": 1,
+          "power": 0.04830745659439785
+        },
+        {
+          "id": "qwen",
+          "time": 11.527740000000028,
+          "front": 1,
+          "power": 0.040478374472516274
+        },
+        {
+          "id": "mlflow",
+          "time": 11.544740000000028,
+          "front": 1,
+          "power": 0.05240890259503427
+        },
+        {
+          "id": "pytorch",
+          "time": 11.594440000000029,
+          "front": 1,
+          "power": 0.03602773321181901
+        },
+        {
+          "id": "cuda",
+          "time": 11.69502000000003,
+          "front": 1,
+          "power": 0.03656742144849087
+        }
+      ]
+    }
+  ],
+  "errors": []
+}

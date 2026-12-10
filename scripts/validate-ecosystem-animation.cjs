@@ -12,7 +12,7 @@ require.extensions[".ts"] = (module, file) =>
     file,
   );
 const {
-  CoreFormationGenerator,
+  CoreFormationGenerator, CORE_SAMPLES,
 } = require("../src/components/estate/ecosystem/core-formation-generator.ts");
 const {
   EnergyPropagationController,
@@ -51,7 +51,7 @@ for (let cycle = 0; cycle < 10; cycle++) {
   core.sample(engine.time, 28);
   assert.ok(
     core.points
-      .slice(0, 28 * 64 * 2)
+      .slice(0, 28 * CORE_SAMPLES * 2)
       .every((v, i) => Math.abs(v - before[i]) < 1e-5),
     "discontinuous formation handoff",
   );
@@ -135,8 +135,8 @@ for (let n = 0; n < 512; n++) {
   const filament = n % 28;
   core.anchor(attachment, filament, n * 0.137);
   let nearest = Infinity;
-  for (let p = 0; p < 63; p++) {
-    const i = (filament * 64 + p) * 2,
+  for (let p = 0; p < CORE_SAMPLES - 1; p++) {
+    const i = (filament * CORE_SAMPLES + p) * 2,
       j = i + 2;
     const ax = core.points[i],
       ay = core.points[i + 1],

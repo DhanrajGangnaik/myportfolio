@@ -1,0 +1,76 @@
+{
+  "status": "validated locally; not committed or deployed",
+  "screenshots": {
+    "desktop": [
+      "idle-1440.png",
+      "selected-1440.png",
+      "idle-1920.png",
+      "selected-1920.png"
+    ],
+    "mobile": [
+      "idle-390.png",
+      "selected-390.png",
+      "restored-390.png"
+    ]
+  },
+  "recordings": [
+    "recordings/desktop-1440.webm",
+    "recordings/desktop-1920.webm",
+    "recordings/mobile-390.webm"
+  ],
+  "checks": [
+    {
+      "command": "node scripts/validate-ecosystem-geometry.cjs",
+      "result": "72 layouts; 69 technologies and 10 domains in each; no packing failures, collisions or clipping"
+    },
+    {
+      "command": "node scripts/validate-ecosystem-animation.cjs",
+      "result": "10 cycles; 53 unique reactions; progressive activation, continuous formation handoff, interrupted switching, reverse flow and 512 source attachments passed"
+    },
+    {
+      "command": "QA_BASE_URL=http://localhost:3000 PLAYWRIGHT_BROWSERS_PATH=/private/tmp/portfolio-browsers node scripts/validate-ecosystem-typography.cjs",
+      "result": "12 viewport/browser combinations; every domain glyph inside its segment in Chromium, Firefox and WebKit"
+    },
+    {
+      "command": "QA_WIDTH=<1440|1920|390> PLAYWRIGHT_BROWSERS_PATH=/private/tmp/portfolio-browsers node scripts/review-ecosystem-correction.cjs",
+      "result": "Final Firefox evidence; pause, bounds, hover, stationary desktop base positions, rapid switches, core reset, all ten reduced-motion mobile selections; zero page errors"
+    },
+    {
+      "command": "npx tsc --noEmit",
+      "result": "passed"
+    },
+    {
+      "command": "npm run build",
+      "result": "passed after final source edits"
+    },
+    {
+      "command": "npm run lint",
+      "result": "zero errors; one warning in generated .content-collections/generated/allPosts.js"
+    },
+    {
+      "command": "git diff --check",
+      "result": "passed"
+    },
+    {
+      "command": "gitnexus_detect_changes({scope: all})",
+      "result": "Aggregate critical risk: 18 affected processes, confined to ecosystem rendering/layout and its validation. Reviewed against source diff and exercised with the checks above."
+    }
+  ],
+  "modified_source_files": [
+    "src/app/globals.css",
+    "src/components/estate/ecosystem/radial-layout-engine.ts",
+    "src/components/estate/ecosystem/core-formation-generator.ts",
+    "src/components/estate/ecosystem/ecosystem-renderer.ts",
+    "src/components/estate/ecosystem/engineering-ecosystem.tsx",
+    "scripts/validate-ecosystem-animation.cjs",
+    "scripts/review-ecosystem-correction.cjs"
+  ],
+  "limitations": [
+    "Mobile runs use browser emulation, not physical hardware.",
+    "Mobile overview uses compact technology markers; selected mobile domains reveal logos and names.",
+    "Hydra and The Harvester remain text entries because their verified registry records contain no logo.",
+    "The browser connector was unavailable; local Playwright browsers supplied the evidence.",
+    "Initial Chrome multi-viewport recording ended prematurely; final recordings and interaction checks were completed with Firefox."
+  ],
+  "scope": "Global website design, homepage media and verified technology registry unchanged. Existing generated index.js modification predates this task."
+}

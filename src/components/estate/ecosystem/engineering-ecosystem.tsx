@@ -11,7 +11,6 @@ import {
   type CSSProperties,
 } from "react";
 import Image from "next/image";
-import { Pause, Play } from "lucide-react";
 import { experienceLabels } from "@/data/technology-stack";
 import { domains } from "./ecosystem-data";
 import { createRadialLayout, type Metrics } from "./radial-layout-engine";
@@ -68,6 +67,7 @@ export function EngineeringEcosystem() {
   const model = useRef<EcosystemRenderer | null>(null);
   const bindings = useRef<RenderBindings>({
     stage: null,
+    particles: null,
     viewport: null,
     domainVisuals: new Map(),
     technologyVisuals: new Map(),
@@ -78,6 +78,10 @@ export function EngineeringEcosystem() {
     domain: null,
     technology: null,
     until: 0,
+    core: false,
+    coreUntil: 0,
+    pointerX: 0,
+    pointerY: 0,
   });
   const [measurement, setMeasurement] = useState<{
     width: number;
@@ -87,8 +91,7 @@ export function EngineeringEcosystem() {
   const [retainedFocus, setRetainedFocus] = useState<string | null>(null);
   const requested = useRef<string | null>(null);
   const focusedId = useRef<string | null>(null);
-  const [paused, setPaused] = useState(false),
-    [reduced, setReduced] = useState(false),
+  const [reduced, setReduced] = useState(false),
     [visible, setVisible] = useState(false),
     [tabVisible, setTabVisible] = useState(true);
   const id = useId().replaceAll(":", "");
@@ -105,7 +108,7 @@ export function EngineeringEcosystem() {
         : null,
     [measurement, focus],
   );
-  const running = visible && tabVisible && !paused && !reduced;
+  const running = visible && tabVisible && !reduced;
 
   useEffect(() => {
     const element = root.current;
@@ -167,7 +170,6 @@ export function EngineeringEcosystem() {
 
   useLayoutEffect(() => {
     if (!layout || !canvas.current || !root.current) return;
-    const changedLayout = !model.current || model.current.layout !== layout;
     if (!model.current)
       model.current = new EcosystemRenderer(
         canvas.current,
@@ -189,13 +191,13 @@ export function EngineeringEcosystem() {
       renderer.render(dt, reduced);
       if (running) frame = requestAnimationFrame(draw);
     };
-    renderer.render(0, reduced || (paused && changedLayout));
+    renderer.render(0, reduced);
     if (running) frame = requestAnimationFrame(draw);
     return () => {
       cancelled = true;
       cancelAnimationFrame(frame);
     };
-  }, [layout, running, reduced, paused]);
+  }, [layout, running, reduced]);
 
   useEffect(
     () => () => {
@@ -211,15 +213,15 @@ export function EngineeringEcosystem() {
       hover.current.domain = null;
       hover.current.technology = null;
       requested.current = domainId;
-      model.current.command(domainId, paused || reduced);
+      model.current.command(domainId, reduced);
       setActive(domainId);
-      if ((domainId && !focusedId.current) || paused || reduced) {
+      if ((domainId && !focusedId.current) || reduced) {
         focusedId.current = domainId;
         setRetainedFocus(domainId);
       }
-      if (paused || reduced) model.current.render(0, true);
+      if (reduced) model.current.render(0, true);
     },
-    [paused, reduced],
+    [reduced],
   );
   const activeDomain = domains.find((domain) => domain.id === active);
   return (
@@ -233,6 +235,9 @@ export function EngineeringEcosystem() {
       data-focused={Boolean(layout?.focused)}
       data-running={running}
       data-ready={Boolean(layout)}
+      style={layout && !layout.mobile ? {
+        "--eco-idle-inset": `${Math.max(0, layout.cy - layout.radius - 22 - 28)}px`,
+      } as CSSProperties : undefined}
       onKeyDown={(event) => {
         if (event.key === "Escape") {
           event.preventDefault();
@@ -255,31 +260,28 @@ export function EngineeringEcosystem() {
         controls.current[next]?.focus();
       }}
     >
-      <button
-        className="ecosystem-pause"
-        type="button"
-        aria-label={
-          paused ? "Resume ecosystem animation" : "Pause ecosystem animation"
-        }
-        aria-pressed={paused}
-        onClick={() => setPaused((value) => !value)}
-        disabled={reduced}
-      >
-        {paused || reduced ? (
-          <Play size={14} aria-hidden="true" />
-        ) : (
-          <Pause size={14} aria-hidden="true" />
-        )}
-      </button>
       <div
         className="eco-stage"
         ref={(element) => {
           stage.current = element;
           bindings.current.stage = element;
         }}
+        onPointerMove={(event) => {
+          const rect = event.currentTarget.getBoundingClientRect();
+          const technology = (event.target as Element).closest<HTMLElement>(".eco-tech-hit")?.dataset.technology || null;
+          model.current?.pointer(event.clientX - rect.left, event.clientY - rect.top, technology, event.pointerType !== "mouse");
+          if (reduced) model.current?.render(0, true);
+        }}
+        onPointerDown={(event) => {
+          if (event.pointerType === "mouse") return;
+          const rect = event.currentTarget.getBoundingClientRect();
+          model.current?.pointer(event.clientX - rect.left, event.clientY - rect.top, null, true);
+        }}
+        onPointerLeave={() => model.current?.leavePointer()}
         style={layout ? { height: layout.height } : undefined}
       >
         <canvas ref={canvas} className="eco-field" aria-hidden="true" />
+        <canvas ref={(element) => { bindings.current.particles = element; }} className="eco-particles" aria-hidden="true" />
         {layout && (
           <>
             <svg
@@ -365,9 +367,10 @@ export function EngineeringEcosystem() {
                         onPointerEnter={() => {
                           hover.current.domain = domain.id;
                         }}
-                        onPointerLeave={() => {
-                          hover.current.domain = null;
-                        }}
+                        onPointerLeave={() => { hover.current.domain = null; }}
+                        onFocus={() => { hover.current.domain = domain.id; }}
+                        onBlur={() => { hover.current.domain = null; }}
+                        onPointerDown={() => { hover.current.domain = domain.id; }}
                       />
                     </g>
                   );
@@ -380,8 +383,11 @@ export function EngineeringEcosystem() {
                   className="eco-tech-hit"
                   key={leaf.technology.id}
                   data-technology={leaf.technology.id}
+                  data-revealed="false"
                   data-domain={leaf.domainId}
                   style={{
+                    visibility: "hidden",
+                    pointerEvents: "none",
                     left: leaf.x,
                     top: leaf.y,
                     width: leaf.compact ? 4 : leaf.reserveWidth,
@@ -410,6 +416,7 @@ export function EngineeringEcosystem() {
                   <div
                     className="eco-technology"
                     data-compact={leaf.compact}
+                    data-label={leaf.technology.name}
                     style={
                       {
                         width: leaf.width,
@@ -461,6 +468,8 @@ export function EngineeringEcosystem() {
                   : "Living energy core"
               }
               aria-controls={`${id}-information`}
+              onFocus={() => { hover.current.core = true; }}
+              onBlur={() => { hover.current.core = false; }}
               onClick={() => select(null)}
               ref={(element) => {
                 bindings.current.coreButton = element;

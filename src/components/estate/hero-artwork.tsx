@@ -74,6 +74,7 @@ export function HeroArtwork({ media = HERO_MEDIA }: { media?: HeroMedia }) {
       {media.mp4 && (
         <video
           ref={player}
+          crossOrigin="anonymous"
           width={720}
           height={720}
           muted

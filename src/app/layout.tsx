@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import localFont from "next/font/local";
 import { Navigation } from "@/components/estate/navigation";
+import { AnimatedTabIcon } from "@/components/estate/tab-icon/animated-tab-icon";
 import { DATA } from "@/data/resume";
 import "./globals.css";
 const display = localFont({
@@ -18,7 +19,6 @@ export const metadata: Metadata = {
   description,
   alternates: { canonical: "/" },
   authors: [{ name: DATA.name }],
-  icons: { icon: "/icon.svg" },
   openGraph: {
     title,
     description,
@@ -61,6 +61,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={display.variable}>
+        <AnimatedTabIcon />
         <a className="skip-link" href="#main">
           Skip to content
         </a>

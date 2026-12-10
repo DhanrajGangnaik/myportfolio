@@ -1,5 +1,5 @@
 import type { Domain } from "./ecosystem-data";
-import { CoreFormationGenerator } from "./core-formation-generator";
+import { CoreFormationGenerator, IDLE_CORE_COLOR } from "./core-formation-generator";
 import {
   clamp,
   ease,
@@ -93,7 +93,7 @@ export class EnergyPropagationController {
       }
     }
     this.active = id;
-    const color = this.domains.find((d) => d.id === id)?.color || "#00CDE8";
+    const color = this.domains.find((d) => d.id === id)?.color || IDLE_CORE_COLOR;
     this.core.react(reason, this.time, color);
     this.followup = {
       at: this.time + 0.34 + Math.random() * 0.18,

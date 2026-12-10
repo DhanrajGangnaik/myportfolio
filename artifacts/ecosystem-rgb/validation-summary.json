@@ -1,0 +1,160 @@
+{
+  "status": "implemented and inspected locally; not committed, pushed or deployed",
+  "url": "http://localhost:3000",
+  "implementation": [
+    "Raw WebGL point sprites: one immutable seeded 3D particle buffer and one draw call, with spectral RGB offsets inside each sprite. No global chromatic CSS filter or parallel particle simulations.",
+    "6000 desktop / 2400 mobile submitted particles, capped DPR 1.75 / 1.5; exponential density adaptation with a fading draw boundary; reduced CPU particle fallback if WebGL is unavailable or lost.",
+    "Gaussian pointer influence with local tangential displacement, luminosity and spectral dispersion. The core does not translate toward the cursor or carve a hole.",
+    "Randomized local spatial bands and RGB interference use a 140ms rise and 600ms recovery. Interruptions start at the current burst and seed values. Domain colours blend from the current palette.",
+    "Independent damped domain elevation, brightness, edge light and typography; technology hover reaches about 1.17 scale, shifts outward, brightens and accelerates its existing travelling wave.",
+    "Visible-path hit testing follows the same sampled cubic Bezier geometry. Flow phase integrates velocity rather than multiplying time by a changing speed.",
+    "Only a selected domain reveals technologies. Idle has no external paths or technologies; reverse-flow retirement is retained. Reselecting the active domain preserves existing activation power; cancelling before activation reveals nothing.",
+    "The existing lifecycle suspends animation offscreen and in background tabs. GPU resources and context-loss/restoration handlers are cleaned up on unmount. Reduced motion freezes evolution and disables glitch bursts.",
+    "Desktop retains parent-domain positions; only mobile expands into the labelled focused layout. Resize transitions snapshot current interpolated positions."
+  ],
+  "modified_files_for_this_refinement": [
+    "src/components/estate/ecosystem/particle-core.ts",
+    "src/components/estate/ecosystem/ecosystem-renderer.ts",
+    "src/components/estate/ecosystem/engineering-ecosystem.tsx",
+    "src/app/globals.css",
+    "scripts/validate-ecosystem-rgb.cjs"
+  ],
+  "performance": {
+    "idle": {
+      "browser": "Firefox WebGL, local automated browser; not a physical mobile measurement",
+      "continuous_test_seconds": 61.217,
+      "recorded_fps_after_first_120_samples": 60.000753372688095,
+      "recorded_frame_p95_ms": 17.159999999999854,
+      "recorded_frame_p99_ms": 17.659999999999854,
+      "recorded_frame_max_ms": 17.699999999999818,
+      "average_renderer_cpu_work_ms": 0.8768817204301075,
+      "particle_frames_during_test": 3674,
+      "new_geometry_uploads_during_test": 0,
+      "new_shader_programs_during_test": 0,
+      "submitted_particle_budget": 6000
+    },
+    "active": {
+      "browser": "Firefox WebGL, local automated browser; not a physical mobile measurement",
+      "continuous_test_seconds": 61.215,
+      "recorded_fps_after_first_120_samples": 60.00089510323794,
+      "recorded_frame_p95_ms": 17.159999999999854,
+      "recorded_frame_p99_ms": 17.659999999996217,
+      "recorded_frame_max_ms": 17.700000000004366,
+      "average_renderer_cpu_work_ms": 3.013541666666667,
+      "particle_frames_during_test": 3673,
+      "new_geometry_uploads_during_test": 0,
+      "new_shader_programs_during_test": 0,
+      "submitted_particle_budget": 6000
+    }
+  },
+  "validation": {
+    "all_technology_hover_responses": 69,
+    "direct_pathway_hover": true,
+    "unique_formation_reactions_in_interaction_run": 61,
+    "repeated_active_domain_selections_without_energy_reset": 10,
+    "early_cancel": "never revealed technologies",
+    "page_errors": [],
+    "gpu_cleanup": {
+      "before": {
+        "buffers": 2,
+        "uploads": 2,
+        "programs": 2,
+        "deletedBuffers": 0,
+        "deletedPrograms": 0,
+        "draws": 4405
+      },
+      "after": {
+        "buffers": 2,
+        "uploads": 2,
+        "programs": 2,
+        "deletedBuffers": 1,
+        "deletedPrograms": 1,
+        "draws": 4409
+      }
+    },
+    "mobile_browsers": {
+      "chromium": "webgl",
+      "webkit": "webgl"
+    },
+    "passed": [
+      "All 69 technology hovers and stable hit regions",
+      "Rapid hover across all ten domains",
+      "Five core entry/exit cycles",
+      "Direct pathway hover",
+      "20 rapid domain switches",
+      "Repeated selection/disengagement",
+      "61-second continuous idle evolution",
+      "61-second continuous active transmission",
+      "Selected-only visibility and 10 same-domain reselections",
+      "Early cancellation without ghost technology reveal",
+      "Pause/resume",
+      "Reduced motion with zero glitch and fixed shader time",
+      "Offscreen draw suspension",
+      "Deliberate WebGL context loss, particle fallback and recovery",
+      "GPU buffer/program deletion on navigation",
+      "Mobile touch, visible names, scrolling and orientation changes in Chromium and WebKit",
+      "72 layout packings, 69 technologies, ten domains, no collisions or clipping",
+      "Animation controller: ten cycles, 53 unique reactions and 512 source attachment checks",
+      "Production build",
+      "TypeScript",
+      "ESLint: zero errors; one existing warning in generated allPosts.js",
+      "git diff --check"
+    ],
+    "commands": [
+      "npx tsc --noEmit",
+      "npm run build",
+      "npm run lint",
+      "node scripts/validate-ecosystem-geometry.cjs",
+      "node scripts/validate-ecosystem-animation.cjs",
+      "QA_BROWSER=firefox QA_MODE=interactions PLAYWRIGHT_BROWSERS_PATH=/private/tmp/portfolio-browsers node scripts/validate-ecosystem-rgb.cjs",
+      "QA_BROWSER=firefox QA_MODE=endurance-idle PLAYWRIGHT_BROWSERS_PATH=/private/tmp/portfolio-browsers node scripts/validate-ecosystem-rgb.cjs",
+      "QA_BROWSER=firefox QA_MODE=endurance-active PLAYWRIGHT_BROWSERS_PATH=/private/tmp/portfolio-browsers node scripts/validate-ecosystem-rgb.cjs",
+      "QA_MODE=chromatic PLAYWRIGHT_BROWSERS_PATH=/private/tmp/portfolio-browsers node scripts/validate-ecosystem-rgb.cjs",
+      "QA_MODE=mobile PLAYWRIGHT_BROWSERS_PATH=/private/tmp/portfolio-browsers node scripts/validate-ecosystem-rgb.cjs",
+      "QA_BROWSER=webkit QA_MODE=mobile PLAYWRIGHT_BROWSERS_PATH=/private/tmp/portfolio-browsers node scripts/validate-ecosystem-rgb.cjs",
+      "gitnexus_detect_changes({repo: myportfolio, scope: all})"
+    ]
+  },
+  "gitnexus_review": {
+    "aggregate_risk": "critical; 23 ecosystem flows across the total uncommitted work, including the preceding visual correction",
+    "action": "Warning reported; changed scope reviewed against source and covered by geometry, propagation, rendering, interaction, lifecycle and build checks. Fresh CLI impact for ParticleCore reports LOW: two direct dependents, one ecosystem construction process. Existing direct renderer callers remain compatible.",
+    "index_limitation": "The MCP connection retained stale/incomplete caller metadata despite local refresh; CLI impact and explicit source references supplemented it. Untracked new files were manually reviewed and included in build/browser checks."
+  },
+  "visual_review": {
+    "screenshots": [
+      "desktop-core-hover.png",
+      "active-domain-palette.png",
+      "engagement-burst.png",
+      "switch-burst.png",
+      "reselection-burst.png",
+      "dissolution-burst.png",
+      "desktop-1920-idle.png",
+      "mobile-focused.png",
+      "mobile-tech-touch.png",
+      "mobile-restored.png"
+    ],
+    "recordings": [
+      "recordings/interactions-firefox.webm",
+      "recordings/chromatic-chromium.webm",
+      "recordings/endurance-idle-firefox.webm",
+      "recordings/endurance-active-firefox.webm",
+      "recordings/mobile-chromium.webm",
+      "recordings/mobile-webkit.webm"
+    ],
+    "inspected_recording_frames": [
+      "idle-frame-25.png",
+      "active-frame-35.png",
+      "chromatic-frame-7.png",
+      "mobile-frame-7.png"
+    ],
+    "notes": "Final shared mobile screenshot filenames show the latest WebKit capture; both browser recordings and JSON evidence are retained."
+  },
+  "remaining_limitations": [
+    "Mobile validation uses emulated viewports and touch, not physical phones. Sustained measurements are local headless Firefox results, not universal hardware guarantees.",
+    "Long Chromium recording sessions closed unexpectedly in this environment. The full interaction and 60-second endurance evidence was completed in Firefox; shorter Chromium chromatic and mobile runs passed.",
+    "Background-tab suspension is implemented and source-reviewed; offscreen suspension was explicitly exercised. A real operating-system tab switch was not separately measured.",
+    "The Canvas fallback retains volume, pointer response and RGB accents at reduced detail; full spectral point-sprite shading requires WebGL.",
+    "QA scripts use the existing Playwright installation under /private/tmp/portfolio-qa. No production dependency was added."
+  ],
+  "scope": "Verified technology registry, homepage GIF/video, other website sections and global colour palette unchanged. Prior uncommitted visual-correction files and the pre-existing generated index.js change are preserved."
+}

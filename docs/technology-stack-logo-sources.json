@@ -501,7 +501,7 @@
     {
       "technology": "macOS",
       "path": "public/logos/stack-macos.svg",
-      "source": "https://commons.wikimedia.org/wiki/File:MacOS_wordmark_(2017).svg",
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@13.0.0/icons/apple.svg",
       "treatment": "Standard monochrome light variant for the dark exhibit"
     },
     {

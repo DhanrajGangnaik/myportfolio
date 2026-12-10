@@ -1,6 +1,16 @@
 {
   "assets": [
     {
+      "id": "hydra",
+      "logo": "/logos/eco-hydra.svg",
+      "source": "https://www.kali.org/tools/hydra/images/hydra-logo.svg"
+    },
+    {
+      "id": "theharvester",
+      "logo": "/logos/eco-theharvester.svg",
+      "source": "https://www.kali.org/tools/theharvester/images/theharvester-logo.svg"
+    },
+    {
       "id": "c",
       "logo": "/logos/eco-c.svg",
       "source": "https://github.com/devicons/devicon/blob/master/icons/c/c-original.svg"
@@ -42,7 +52,6 @@
   "notes": [
     "Existing marks retain the provenance in technology-stack-logo-sources.json.",
     "Newly requested tools carry exploration status.",
-    "Hydra and The Harvester use readable names because no suitable local official mark is supplied.",
     "Development and robotics entries have been removed from this component registry as requested."
   ]
 }
