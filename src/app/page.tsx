@@ -1,4 +1,4 @@
-import { Mail, Send } from "lucide-react";
+import { Instagram, Mail, Send } from "lucide-react";
 import { Icons } from "@/components/icons";
 import { TopographicField } from "@/components/estate/topographic-field";
 import { ProjectArtwork } from "@/components/estate/project-artwork";
@@ -126,6 +126,7 @@ export default function Page() {
               { name: "Telegram", url: "https://t.me/dhanrajgangnaik", icon: Send },
               { name: "X", url: "https://x.com/DhanrajGan47656", icon: Icons.x },
               DATA.contact.social.LinkedIn,
+              { name: "Instagram", url: "https://www.instagram.com/dhanrajgangnaik?evlk=MWkyb2x4OGkzaTRqOA%3D%3D&utm_source=qr", icon: Instagram },
             ].map(({ name, url, icon: Icon }) => (
               <a href={url} key={name} aria-label={name}>
                 <Icon className="contact-platform-icon" aria-hidden="true" focusable="false" />
